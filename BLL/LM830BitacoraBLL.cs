@@ -31,6 +31,21 @@ namespace LM830BLL
             }
         }
 
+        public void LM830RegistrarEvento(string LM830modulo, string LM830evento, int LM830criticidad)
+        {
+            try
+            {
+                LM830RegistrarEvento(new LM830Bitacora
+                {
+                    LM830Login = LM830SessionManager.LM830Instance.LM830UsuarioActual().LM830Username,
+                    LM830Modulo = LM830modulo,
+                    LM830Evento = LM830evento.Length > 100 ? LM830evento.Substring(0, 100) : LM830evento,
+                    LM830Criticidad = LM830criticidad
+                });
+            }
+            catch { }
+        }
+
         public static DateTime LM830AhoraSinMilisegundos()
         {
             DateTime LM830ahora = DateTime.Now;

@@ -2,15 +2,8 @@
 {
     partial class LM830frmGestionPerfiles
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer LM830components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool LM830disposing)
         {
             if (LM830disposing && (LM830components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager LM830resources = new System.ComponentModel.ComponentResourceManager(typeof(LM830frmGestionPerfiles));
@@ -120,16 +109,10 @@
             this.LM830pnlPerfiles.SuspendLayout();
             this.LM830pnlFamilias.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // txtNombrePermiso
-            // 
             this.LM830txtNombrePermiso.Location = new System.Drawing.Point(302, 50);
             this.LM830txtNombrePermiso.Name = "LM830txtNombrePermiso";
             this.LM830txtNombrePermiso.Size = new System.Drawing.Size(130, 20);
             this.LM830txtNombrePermiso.TabIndex = 0;
-            // 
-            // btnCrearPermiso
-            // 
             this.LM830btnCrearPermiso.Location = new System.Drawing.Point(302, 85);
             this.LM830btnCrearPermiso.Name = "LM830btnCrearPermiso";
             this.LM830btnCrearPermiso.Size = new System.Drawing.Size(130, 23);
@@ -137,17 +120,11 @@
             this.LM830btnCrearPermiso.Text = "Crear permiso";
             this.LM830btnCrearPermiso.UseVisualStyleBackColor = true;
             this.LM830btnCrearPermiso.Click += new System.EventHandler(this.LM830BtnCrearPermiso_Click);
-            // 
-            // dgvPermisos
-            // 
             this.LM830dgvPermisos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.LM830dgvPermisos.Location = new System.Drawing.Point(11, 11);
             this.LM830dgvPermisos.Name = "LM830dgvPermisos";
             this.LM830dgvPermisos.Size = new System.Drawing.Size(261, 150);
             this.LM830dgvPermisos.TabIndex = 3;
-            // 
-            // btnEliminarPermiso
-            // 
             this.LM830btnEliminarPermiso.Location = new System.Drawing.Point(302, 114);
             this.LM830btnEliminarPermiso.Name = "LM830btnEliminarPermiso";
             this.LM830btnEliminarPermiso.Size = new System.Drawing.Size(130, 23);
@@ -155,16 +132,10 @@
             this.LM830btnEliminarPermiso.Text = "Eliminar";
             this.LM830btnEliminarPermiso.UseVisualStyleBackColor = true;
             this.LM830btnEliminarPermiso.Click += new System.EventHandler(this.LM830BtnEliminarPermiso_Click);
-            // 
-            // txtNombreFamilia
-            // 
             this.LM830txtNombreFamilia.Location = new System.Drawing.Point(300, 50);
             this.LM830txtNombreFamilia.Name = "LM830txtNombreFamilia";
             this.LM830txtNombreFamilia.Size = new System.Drawing.Size(131, 20);
             this.LM830txtNombreFamilia.TabIndex = 5;
-            // 
-            // btnCrearFamilia
-            // 
             this.LM830btnCrearFamilia.Location = new System.Drawing.Point(300, 85);
             this.LM830btnCrearFamilia.Name = "LM830btnCrearFamilia";
             this.LM830btnCrearFamilia.Size = new System.Drawing.Size(131, 23);
@@ -172,26 +143,17 @@
             this.LM830btnCrearFamilia.Text = "Crear familia";
             this.LM830btnCrearFamilia.UseVisualStyleBackColor = true;
             this.LM830btnCrearFamilia.Click += new System.EventHandler(this.LM830BtnCrearFamilia_Click);
-            // 
-            // lstFamilias
-            // 
             this.LM830lstFamilias.FormattingEnabled = true;
             this.LM830lstFamilias.Location = new System.Drawing.Point(11, 13);
             this.LM830lstFamilias.Name = "LM830lstFamilias";
             this.LM830lstFamilias.Size = new System.Drawing.Size(263, 147);
             this.LM830lstFamilias.TabIndex = 7;
             this.LM830lstFamilias.SelectedIndexChanged += new System.EventHandler(this.LM830LstFamilias_SelectedIndexChanged);
-            // 
-            // clbPermisosDisp
-            // 
             this.LM830clbPermisosDisp.FormattingEnabled = true;
             this.LM830clbPermisosDisp.Location = new System.Drawing.Point(19, 204);
             this.LM830clbPermisosDisp.Name = "LM830clbPermisosDisp";
             this.LM830clbPermisosDisp.Size = new System.Drawing.Size(189, 94);
             this.LM830clbPermisosDisp.TabIndex = 8;
-            // 
-            // btnAsignarPermisos
-            // 
             this.LM830btnAsignarPermisos.Location = new System.Drawing.Point(19, 304);
             this.LM830btnAsignarPermisos.Name = "LM830btnAsignarPermisos";
             this.LM830btnAsignarPermisos.Size = new System.Drawing.Size(189, 23);
@@ -199,9 +161,6 @@
             this.LM830btnAsignarPermisos.Text = "Asignar";
             this.LM830btnAsignarPermisos.UseVisualStyleBackColor = true;
             this.LM830btnAsignarPermisos.Click += new System.EventHandler(this.LM830BtnAsignarPermisos_Click);
-            // 
-            // btnQuitarPermisos
-            // 
             this.LM830btnQuitarPermisos.Location = new System.Drawing.Point(241, 304);
             this.LM830btnQuitarPermisos.Name = "LM830btnQuitarPermisos";
             this.LM830btnQuitarPermisos.Size = new System.Drawing.Size(200, 23);
@@ -209,9 +168,6 @@
             this.LM830btnQuitarPermisos.Text = "Quitar";
             this.LM830btnQuitarPermisos.UseVisualStyleBackColor = true;
             this.LM830btnQuitarPermisos.Click += new System.EventHandler(this.LM830BtnQuitarPermisos_Click);
-            // 
-            // btnAsignarSubfamilia
-            // 
             this.LM830btnAsignarSubfamilia.Location = new System.Drawing.Point(19, 140);
             this.LM830btnAsignarSubfamilia.Name = "LM830btnAsignarSubfamilia";
             this.LM830btnAsignarSubfamilia.Size = new System.Drawing.Size(189, 23);
@@ -219,33 +175,21 @@
             this.LM830btnAsignarSubfamilia.Text = "Asignar";
             this.LM830btnAsignarSubfamilia.UseVisualStyleBackColor = true;
             this.LM830btnAsignarSubfamilia.Click += new System.EventHandler(this.LM830BtnAsignarSubfamilia_Click);
-            // 
-            // clbPermisosAsig
-            // 
             this.LM830clbPermisosAsig.FormattingEnabled = true;
             this.LM830clbPermisosAsig.Location = new System.Drawing.Point(241, 204);
             this.LM830clbPermisosAsig.Name = "LM830clbPermisosAsig";
             this.LM830clbPermisosAsig.Size = new System.Drawing.Size(200, 94);
             this.LM830clbPermisosAsig.TabIndex = 12;
-            // 
-            // clbSubfamiliasDisp
-            // 
             this.LM830clbSubfamiliasDisp.FormattingEnabled = true;
             this.LM830clbSubfamiliasDisp.Location = new System.Drawing.Point(19, 40);
             this.LM830clbSubfamiliasDisp.Name = "LM830clbSubfamiliasDisp";
             this.LM830clbSubfamiliasDisp.Size = new System.Drawing.Size(189, 94);
             this.LM830clbSubfamiliasDisp.TabIndex = 13;
-            // 
-            // clbSubfamiliasAsig
-            // 
             this.LM830clbSubfamiliasAsig.FormattingEnabled = true;
             this.LM830clbSubfamiliasAsig.Location = new System.Drawing.Point(241, 40);
             this.LM830clbSubfamiliasAsig.Name = "LM830clbSubfamiliasAsig";
             this.LM830clbSubfamiliasAsig.Size = new System.Drawing.Size(200, 94);
             this.LM830clbSubfamiliasAsig.TabIndex = 14;
-            // 
-            // btnQuitarSubfamilia
-            // 
             this.LM830btnQuitarSubfamilia.Location = new System.Drawing.Point(241, 140);
             this.LM830btnQuitarSubfamilia.Name = "LM830btnQuitarSubfamilia";
             this.LM830btnQuitarSubfamilia.Size = new System.Drawing.Size(200, 23);
@@ -253,9 +197,6 @@
             this.LM830btnQuitarSubfamilia.Text = "Quitar";
             this.LM830btnQuitarSubfamilia.UseVisualStyleBackColor = true;
             this.LM830btnQuitarSubfamilia.Click += new System.EventHandler(this.LM830BtnQuitarSubfamilia_Click);
-            // 
-            // btnEliminarFamilia
-            // 
             this.LM830btnEliminarFamilia.Location = new System.Drawing.Point(300, 114);
             this.LM830btnEliminarFamilia.Name = "LM830btnEliminarFamilia";
             this.LM830btnEliminarFamilia.Size = new System.Drawing.Size(131, 23);
@@ -263,16 +204,10 @@
             this.LM830btnEliminarFamilia.Text = "Eliminar";
             this.LM830btnEliminarFamilia.UseVisualStyleBackColor = true;
             this.LM830btnEliminarFamilia.Click += new System.EventHandler(this.LM830BtnEliminarFamilia_Click);
-            // 
-            // txtNombrePerfil
-            // 
             this.LM830txtNombrePerfil.Location = new System.Drawing.Point(298, 48);
             this.LM830txtNombrePerfil.Name = "LM830txtNombrePerfil";
             this.LM830txtNombrePerfil.Size = new System.Drawing.Size(131, 20);
             this.LM830txtNombrePerfil.TabIndex = 17;
-            // 
-            // btnCrearPerfil
-            // 
             this.LM830btnCrearPerfil.Location = new System.Drawing.Point(299, 83);
             this.LM830btnCrearPerfil.Name = "LM830btnCrearPerfil";
             this.LM830btnCrearPerfil.Size = new System.Drawing.Size(130, 23);
@@ -280,26 +215,17 @@
             this.LM830btnCrearPerfil.Text = "Crear perfil";
             this.LM830btnCrearPerfil.UseVisualStyleBackColor = true;
             this.LM830btnCrearPerfil.Click += new System.EventHandler(this.LM830BtnCrearPerfil_Click);
-            // 
-            // lstPerfiles
-            // 
             this.LM830lstPerfiles.FormattingEnabled = true;
             this.LM830lstPerfiles.Location = new System.Drawing.Point(12, 12);
             this.LM830lstPerfiles.Name = "LM830lstPerfiles";
             this.LM830lstPerfiles.Size = new System.Drawing.Size(261, 147);
             this.LM830lstPerfiles.TabIndex = 19;
             this.LM830lstPerfiles.SelectedIndexChanged += new System.EventHandler(this.LM830LstPerfiles_SelectedIndexChanged);
-            // 
-            // clbFamiliasDispPerfil
-            // 
             this.LM830clbFamiliasDispPerfil.FormattingEnabled = true;
             this.LM830clbFamiliasDispPerfil.Location = new System.Drawing.Point(22, 40);
             this.LM830clbFamiliasDispPerfil.Name = "LM830clbFamiliasDispPerfil";
             this.LM830clbFamiliasDispPerfil.Size = new System.Drawing.Size(188, 94);
             this.LM830clbFamiliasDispPerfil.TabIndex = 20;
-            // 
-            // btnAsignarFamiliaPerfil
-            // 
             this.LM830btnAsignarFamiliaPerfil.Location = new System.Drawing.Point(22, 139);
             this.LM830btnAsignarFamiliaPerfil.Name = "LM830btnAsignarFamiliaPerfil";
             this.LM830btnAsignarFamiliaPerfil.Size = new System.Drawing.Size(188, 23);
@@ -307,17 +233,11 @@
             this.LM830btnAsignarFamiliaPerfil.Text = "Asignar familia";
             this.LM830btnAsignarFamiliaPerfil.UseVisualStyleBackColor = true;
             this.LM830btnAsignarFamiliaPerfil.Click += new System.EventHandler(this.LM830BtnAsignarFamiliaPerfil_Click);
-            // 
-            // clbFamiliasAsigPerfil
-            // 
             this.LM830clbFamiliasAsigPerfil.FormattingEnabled = true;
             this.LM830clbFamiliasAsigPerfil.Location = new System.Drawing.Point(245, 40);
             this.LM830clbFamiliasAsigPerfil.Name = "LM830clbFamiliasAsigPerfil";
             this.LM830clbFamiliasAsigPerfil.Size = new System.Drawing.Size(196, 94);
             this.LM830clbFamiliasAsigPerfil.TabIndex = 22;
-            // 
-            // btnQuitarFamiliaPerfil
-            // 
             this.LM830btnQuitarFamiliaPerfil.Location = new System.Drawing.Point(245, 139);
             this.LM830btnQuitarFamiliaPerfil.Name = "LM830btnQuitarFamiliaPerfil";
             this.LM830btnQuitarFamiliaPerfil.Size = new System.Drawing.Size(196, 23);
@@ -325,9 +245,6 @@
             this.LM830btnQuitarFamiliaPerfil.Text = "Quitar familia";
             this.LM830btnQuitarFamiliaPerfil.UseVisualStyleBackColor = true;
             this.LM830btnQuitarFamiliaPerfil.Click += new System.EventHandler(this.LM830BtnQuitarFamiliaPerfil_Click);
-            // 
-            // btnEliminarPerfil
-            // 
             this.LM830btnEliminarPerfil.Location = new System.Drawing.Point(299, 112);
             this.LM830btnEliminarPerfil.Name = "LM830btnEliminarPerfil";
             this.LM830btnEliminarPerfil.Size = new System.Drawing.Size(131, 23);
@@ -335,9 +252,6 @@
             this.LM830btnEliminarPerfil.Text = "Eliminar";
             this.LM830btnEliminarPerfil.UseVisualStyleBackColor = true;
             this.LM830btnEliminarPerfil.Click += new System.EventHandler(this.LM830BtnEliminarPerfil_Click);
-            // 
-            // RbPermisos
-            // 
             this.LM830RbPermisos.AutoSize = true;
             this.LM830RbPermisos.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830RbPermisos.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -349,9 +263,6 @@
             this.LM830RbPermisos.UseVisualStyleBackColor = true;
             this.LM830RbPermisos.Visible = false;
             this.LM830RbPermisos.CheckedChanged += new System.EventHandler(this.LM830RbPermisos_CheckedChanged);
-            // 
-            // RbFamilias
-            // 
             this.LM830RbFamilias.AutoSize = true;
             this.LM830RbFamilias.Checked = true;
             this.LM830RbFamilias.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -364,9 +275,6 @@
             this.LM830RbFamilias.Text = "Familias";
             this.LM830RbFamilias.UseVisualStyleBackColor = true;
             this.LM830RbFamilias.CheckedChanged += new System.EventHandler(this.LM830RbFamilias_CheckedChanged_1);
-            // 
-            // RbPerfiles
-            // 
             this.LM830RbPerfiles.AutoSize = true;
             this.LM830RbPerfiles.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830RbPerfiles.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -377,9 +285,6 @@
             this.LM830RbPerfiles.Text = "Perfiles";
             this.LM830RbPerfiles.UseVisualStyleBackColor = true;
             this.LM830RbPerfiles.CheckedChanged += new System.EventHandler(this.LM830RbPerfiles_CheckedChanged);
-            // 
-            // panelPermisos
-            // 
             this.LM830panelPermisos.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panelPermisos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panelPermisos.Controls.Add(this.LM830lblNombrePermisos);
@@ -391,9 +296,6 @@
             this.LM830panelPermisos.Name = "LM830panelPermisos";
             this.LM830panelPermisos.Size = new System.Drawing.Size(460, 172);
             this.LM830panelPermisos.TabIndex = 28;
-            // 
-            // lblNombrePermisos
-            // 
             this.LM830lblNombrePermisos.AutoSize = true;
             this.LM830lblNombrePermisos.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblNombrePermisos.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -402,9 +304,6 @@
             this.LM830lblNombrePermisos.Size = new System.Drawing.Size(66, 18);
             this.LM830lblNombrePermisos.TabIndex = 5;
             this.LM830lblNombrePermisos.Text = "Nombre:";
-            // 
-            // panelFamilias
-            // 
             this.LM830panelFamilias.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panelFamilias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panelFamilias.Controls.Add(this.LM830label8);
@@ -423,9 +322,6 @@
             this.LM830panelFamilias.Name = "LM830panelFamilias";
             this.LM830panelFamilias.Size = new System.Drawing.Size(460, 354);
             this.LM830panelFamilias.TabIndex = 29;
-            // 
-            // label8
-            // 
             this.LM830label8.AutoSize = true;
             this.LM830label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830label8.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -435,9 +331,6 @@
             this.LM830label8.TabIndex = 21;
             this.LM830label8.Text = "Permisos Asignados:";
             this.LM830label8.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // label7
-            // 
             this.LM830label7.AutoSize = true;
             this.LM830label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830label7.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -446,9 +339,6 @@
             this.LM830label7.Size = new System.Drawing.Size(142, 16);
             this.LM830label7.TabIndex = 20;
             this.LM830label7.Text = "Permisos Disponibles:";
-            // 
-            // label5
-            // 
             this.LM830label5.AutoSize = true;
             this.LM830label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830label5.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -458,9 +348,6 @@
             this.LM830label5.TabIndex = 18;
             this.LM830label5.Text = "Familias Asignadas:";
             this.LM830label5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // label4
-            // 
             this.LM830label4.AutoSize = true;
             this.LM830label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830label4.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -469,9 +356,6 @@
             this.LM830label4.Size = new System.Drawing.Size(139, 16);
             this.LM830label4.TabIndex = 17;
             this.LM830label4.Text = "Familias Disponibiles:";
-            // 
-            // label2
-            // 
             this.LM830label2.AutoSize = true;
             this.LM830label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830label2.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -480,9 +364,6 @@
             this.LM830label2.Size = new System.Drawing.Size(66, 18);
             this.LM830label2.TabIndex = 6;
             this.LM830label2.Text = "Nombre:";
-            // 
-            // panelPerfiles
-            // 
             this.LM830panelPerfiles.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panelPerfiles.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panelPerfiles.Controls.Add(this.LM830btnDeshacerPermisoSimple);
@@ -502,18 +383,12 @@
             this.LM830panelPerfiles.Name = "LM830panelPerfiles";
             this.LM830panelPerfiles.Size = new System.Drawing.Size(460, 367);
             this.LM830panelPerfiles.TabIndex = 30;
-            // 
-            // btnDeshacerPermisoSimple
-            // 
             this.LM830btnDeshacerPermisoSimple.Location = new System.Drawing.Point(22, 335);
             this.LM830btnDeshacerPermisoSimple.Name = "LM830btnDeshacerPermisoSimple";
             this.LM830btnDeshacerPermisoSimple.Size = new System.Drawing.Size(188, 23);
             this.LM830btnDeshacerPermisoSimple.TabIndex = 34;
             this.LM830btnDeshacerPermisoSimple.Text = "Deshacer";
             this.LM830btnDeshacerPermisoSimple.UseVisualStyleBackColor = true;
-            // 
-            // lblAsignados
-            // 
             this.LM830lblAsignados.AutoSize = true;
             this.LM830lblAsignados.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblAsignados.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -522,9 +397,6 @@
             this.LM830lblAsignados.Size = new System.Drawing.Size(135, 16);
             this.LM830lblAsignados.TabIndex = 33;
             this.LM830lblAsignados.Text = "Permisos Asignados:";
-            // 
-            // lblPermisoDisponible
-            // 
             this.LM830lblPermisoDisponible.AutoSize = true;
             this.LM830lblPermisoDisponible.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblPermisoDisponible.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -533,9 +405,6 @@
             this.LM830lblPermisoDisponible.Size = new System.Drawing.Size(142, 16);
             this.LM830lblPermisoDisponible.TabIndex = 32;
             this.LM830lblPermisoDisponible.Text = "Permisos Disponibles:";
-            // 
-            // lblFamiliaAsignadas
-            // 
             this.LM830lblFamiliaAsignadas.AutoSize = true;
             this.LM830lblFamiliaAsignadas.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblFamiliaAsignadas.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -544,9 +413,6 @@
             this.LM830lblFamiliaAsignadas.Size = new System.Drawing.Size(129, 16);
             this.LM830lblFamiliaAsignadas.TabIndex = 31;
             this.LM830lblFamiliaAsignadas.Text = "Familias Asignadas:";
-            // 
-            // lblFamiliaDisponible
-            // 
             this.LM830lblFamiliaDisponible.AutoSize = true;
             this.LM830lblFamiliaDisponible.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblFamiliaDisponible.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -555,9 +421,6 @@
             this.LM830lblFamiliaDisponible.Size = new System.Drawing.Size(136, 16);
             this.LM830lblFamiliaDisponible.TabIndex = 29;
             this.LM830lblFamiliaDisponible.Text = "Familias Disponibles:";
-            // 
-            // BtnQuitarPermisoPerfil
-            // 
             this.LM830BtnQuitarPermisoPerfil.Location = new System.Drawing.Point(245, 304);
             this.LM830BtnQuitarPermisoPerfil.Name = "LM830BtnQuitarPermisoPerfil";
             this.LM830BtnQuitarPermisoPerfil.Size = new System.Drawing.Size(196, 23);
@@ -565,9 +428,6 @@
             this.LM830BtnQuitarPermisoPerfil.Text = "Quitar permiso";
             this.LM830BtnQuitarPermisoPerfil.UseVisualStyleBackColor = true;
             this.LM830BtnQuitarPermisoPerfil.Click += new System.EventHandler(this.LM830BtnQuitarPermisoPerfil_Click);
-            // 
-            // BtnAsignarPermisoPerfil
-            // 
             this.LM830BtnAsignarPermisoPerfil.Location = new System.Drawing.Point(22, 306);
             this.LM830BtnAsignarPermisoPerfil.Name = "LM830BtnAsignarPermisoPerfil";
             this.LM830BtnAsignarPermisoPerfil.Size = new System.Drawing.Size(188, 23);
@@ -575,25 +435,16 @@
             this.LM830BtnAsignarPermisoPerfil.Text = "Asignar permiso";
             this.LM830BtnAsignarPermisoPerfil.UseVisualStyleBackColor = true;
             this.LM830BtnAsignarPermisoPerfil.Click += new System.EventHandler(this.LM830BtnAsignarPermisoPerfil_Click);
-            // 
-            // clbPermisosAsigPerfil
-            // 
             this.LM830clbPermisosAsigPerfil.FormattingEnabled = true;
             this.LM830clbPermisosAsigPerfil.Location = new System.Drawing.Point(245, 204);
             this.LM830clbPermisosAsigPerfil.Name = "LM830clbPermisosAsigPerfil";
             this.LM830clbPermisosAsigPerfil.Size = new System.Drawing.Size(196, 94);
             this.LM830clbPermisosAsigPerfil.TabIndex = 26;
-            // 
-            // clbPermisosDispPerfil
-            // 
             this.LM830clbPermisosDispPerfil.FormattingEnabled = true;
             this.LM830clbPermisosDispPerfil.Location = new System.Drawing.Point(22, 206);
             this.LM830clbPermisosDispPerfil.Name = "LM830clbPermisosDispPerfil";
             this.LM830clbPermisosDispPerfil.Size = new System.Drawing.Size(188, 94);
             this.LM830clbPermisosDispPerfil.TabIndex = 25;
-            // 
-            // lblNombreP
-            // 
             this.LM830lblNombreP.AutoSize = true;
             this.LM830lblNombreP.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblNombreP.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -602,16 +453,10 @@
             this.LM830lblNombreP.Size = new System.Drawing.Size(66, 18);
             this.LM830lblNombreP.TabIndex = 17;
             this.LM830lblNombreP.Text = "Nombre:";
-            // 
-            // treeView1
-            // 
             this.LM830treeView1.Location = new System.Drawing.Point(28, 123);
             this.LM830treeView1.Name = "LM830treeView1";
             this.LM830treeView1.Size = new System.Drawing.Size(402, 472);
             this.LM830treeView1.TabIndex = 31;
-            // 
-            // panel1
-            // 
             this.LM830panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel1.Controls.Add(this.LM830btnCerrar);
             this.LM830panel1.Controls.Add(this.LM830btnMaximizar);
@@ -624,9 +469,6 @@
             this.LM830panel1.MouseDown += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseDown);
             this.LM830panel1.MouseMove += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseMove);
             this.LM830panel1.MouseUp += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseUp);
-            // 
-            // btnCerrar
-            // 
             this.LM830btnCerrar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnCerrar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnCerrar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnCerrar.Image")));
@@ -637,9 +479,6 @@
             this.LM830btnCerrar.TabIndex = 8;
             this.LM830btnCerrar.TabStop = false;
             this.LM830btnCerrar.Click += new System.EventHandler(this.LM830btnCerrar_Click);
-            // 
-            // btnMaximizar
-            // 
             this.LM830btnMaximizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMaximizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMaximizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMaximizar.Image")));
@@ -650,9 +489,6 @@
             this.LM830btnMaximizar.TabIndex = 7;
             this.LM830btnMaximizar.TabStop = false;
             this.LM830btnMaximizar.Click += new System.EventHandler(this.LM830btnMaximizar_Click);
-            // 
-            // btnMinimizar
-            // 
             this.LM830btnMinimizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMinimizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMinimizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMinimizar.Image")));
@@ -663,9 +499,6 @@
             this.LM830btnMinimizar.TabIndex = 6;
             this.LM830btnMinimizar.TabStop = false;
             this.LM830btnMinimizar.Click += new System.EventHandler(this.LM830btnMinimizar_Click);
-            // 
-            // panel2
-            // 
             this.LM830panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel2.Controls.Add(this.LM830lstPerfiles);
@@ -677,9 +510,6 @@
             this.LM830panel2.Name = "LM830panel2";
             this.LM830panel2.Size = new System.Drawing.Size(460, 172);
             this.LM830panel2.TabIndex = 33;
-            // 
-            // panel3
-            // 
             this.LM830panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel3.Controls.Add(this.LM830lstFamilias);
@@ -691,9 +521,6 @@
             this.LM830panel3.Name = "LM830panel3";
             this.LM830panel3.Size = new System.Drawing.Size(460, 172);
             this.LM830panel3.TabIndex = 34;
-            // 
-            // panel4
-            // 
             this.LM830panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel4.Controls.Add(this.LM830lblArbol);
@@ -704,9 +531,6 @@
             this.LM830panel4.Name = "LM830panel4";
             this.LM830panel4.Size = new System.Drawing.Size(460, 620);
             this.LM830panel4.TabIndex = 35;
-            // 
-            // lblArbol
-            // 
             this.LM830lblArbol.AutoSize = true;
             this.LM830lblArbol.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblArbol.ForeColor = System.Drawing.SystemColors.Control;
@@ -715,9 +539,6 @@
             this.LM830lblArbol.Size = new System.Drawing.Size(88, 33);
             this.LM830lblArbol.TabIndex = 22;
             this.LM830lblArbol.Text = "Arbol";
-            // 
-            // pnlOpciones
-            // 
             this.LM830pnlOpciones.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830pnlOpciones.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.LM830pnlOpciones.Controls.Add(this.LM830RbPerfiles);
@@ -726,17 +547,11 @@
             this.LM830pnlOpciones.Name = "LM830pnlOpciones";
             this.LM830pnlOpciones.Size = new System.Drawing.Size(403, 52);
             this.LM830pnlOpciones.TabIndex = 32;
-            // 
-            // panel5
-            // 
             this.LM830panel5.BackColor = System.Drawing.Color.DarkGray;
             this.LM830panel5.Location = new System.Drawing.Point(29, 123);
             this.LM830panel5.Name = "LM830panel5";
             this.LM830panel5.Size = new System.Drawing.Size(401, 471);
             this.LM830panel5.TabIndex = 33;
-            // 
-            // panel6
-            // 
             this.LM830panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel6.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel6.Controls.Add(this.LM830lblPerfiles);
@@ -744,9 +559,6 @@
             this.LM830panel6.Name = "LM830panel6";
             this.LM830panel6.Size = new System.Drawing.Size(460, 41);
             this.LM830panel6.TabIndex = 36;
-            // 
-            // lblPerfiles
-            // 
             this.LM830lblPerfiles.AutoSize = true;
             this.LM830lblPerfiles.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblPerfiles.ForeColor = System.Drawing.SystemColors.Control;
@@ -755,9 +567,6 @@
             this.LM830lblPerfiles.Size = new System.Drawing.Size(121, 33);
             this.LM830lblPerfiles.TabIndex = 21;
             this.LM830lblPerfiles.Text = "Perfiles";
-            // 
-            // panel7
-            // 
             this.LM830panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel7.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel7.Controls.Add(this.LM830label6);
@@ -765,9 +574,6 @@
             this.LM830panel7.Name = "LM830panel7";
             this.LM830panel7.Size = new System.Drawing.Size(460, 41);
             this.LM830panel7.TabIndex = 37;
-            // 
-            // label6
-            // 
             this.LM830label6.AutoSize = true;
             this.LM830label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830label6.ForeColor = System.Drawing.SystemColors.Control;
@@ -776,9 +582,6 @@
             this.LM830label6.Size = new System.Drawing.Size(146, 33);
             this.LM830label6.TabIndex = 21;
             this.LM830label6.Text = "Permisos";
-            // 
-            // panel8
-            // 
             this.LM830panel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel8.Controls.Add(this.LM830label10);
@@ -786,9 +589,6 @@
             this.LM830panel8.Name = "LM830panel8";
             this.LM830panel8.Size = new System.Drawing.Size(460, 41);
             this.LM830panel8.TabIndex = 38;
-            // 
-            // label10
-            // 
             this.LM830label10.AutoSize = true;
             this.LM830label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830label10.ForeColor = System.Drawing.SystemColors.Control;
@@ -797,9 +597,6 @@
             this.LM830label10.Size = new System.Drawing.Size(134, 33);
             this.LM830label10.TabIndex = 21;
             this.LM830label10.Text = "Familias";
-            // 
-            // panel9
-            // 
             this.LM830panel9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel9.Controls.Add(this.LM830lblGestionPerfiles);
@@ -807,9 +604,6 @@
             this.LM830panel9.Name = "LM830panel9";
             this.LM830panel9.Size = new System.Drawing.Size(460, 41);
             this.LM830panel9.TabIndex = 39;
-            // 
-            // lblGestionPerfiles
-            // 
             this.LM830lblGestionPerfiles.AutoSize = true;
             this.LM830lblGestionPerfiles.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblGestionPerfiles.ForeColor = System.Drawing.SystemColors.Control;
@@ -818,9 +612,6 @@
             this.LM830lblGestionPerfiles.Size = new System.Drawing.Size(238, 33);
             this.LM830lblGestionPerfiles.TabIndex = 21;
             this.LM830lblGestionPerfiles.Text = "Gestion Perfiles";
-            // 
-            // panel10
-            // 
             this.LM830panel10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel10.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel10.Controls.Add(this.LM830label15);
@@ -828,9 +619,6 @@
             this.LM830panel10.Name = "LM830panel10";
             this.LM830panel10.Size = new System.Drawing.Size(460, 41);
             this.LM830panel10.TabIndex = 38;
-            // 
-            // label15
-            // 
             this.LM830label15.AutoSize = true;
             this.LM830label15.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830label15.ForeColor = System.Drawing.SystemColors.Control;
@@ -839,18 +627,12 @@
             this.LM830label15.Size = new System.Drawing.Size(251, 33);
             this.LM830label15.TabIndex = 21;
             this.LM830label15.Text = "Gestion Familias";
-            // 
-            // pnlPermisos
-            // 
             this.LM830pnlPermisos.Controls.Add(this.LM830panel7);
             this.LM830pnlPermisos.Controls.Add(this.LM830panelPermisos);
             this.LM830pnlPermisos.Location = new System.Drawing.Point(12, 702);
             this.LM830pnlPermisos.Name = "LM830pnlPermisos";
             this.LM830pnlPermisos.Size = new System.Drawing.Size(470, 233);
             this.LM830pnlPermisos.TabIndex = 40;
-            // 
-            // pnlPerfiles
-            // 
             this.LM830pnlPerfiles.Controls.Add(this.LM830panel9);
             this.LM830pnlPerfiles.Controls.Add(this.LM830panel6);
             this.LM830pnlPerfiles.Controls.Add(this.LM830panel2);
@@ -859,9 +641,6 @@
             this.LM830pnlPerfiles.Name = "LM830pnlPerfiles";
             this.LM830pnlPerfiles.Size = new System.Drawing.Size(484, 647);
             this.LM830pnlPerfiles.TabIndex = 41;
-            // 
-            // pnlFamilias
-            // 
             this.LM830pnlFamilias.Controls.Add(this.LM830panel10);
             this.LM830pnlFamilias.Controls.Add(this.LM830panel8);
             this.LM830pnlFamilias.Controls.Add(this.LM830panel3);
@@ -870,9 +649,6 @@
             this.LM830pnlFamilias.Name = "LM830pnlFamilias";
             this.LM830pnlFamilias.Size = new System.Drawing.Size(484, 645);
             this.LM830pnlFamilias.TabIndex = 42;
-            // 
-            // frmGestionPerfiles
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(94)))), ((int)(((byte)(32)))));

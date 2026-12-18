@@ -2,15 +2,8 @@
 {
     partial class LM830frmEntregarPremio
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer LM830components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool LM830disposing)
         {
             if (LM830disposing && (LM830components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             this.LM830pnlTitulo = new System.Windows.Forms.Panel();
@@ -46,9 +35,6 @@
             this.LM830grpDetalle.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.LM830dgvAutorizados)).BeginInit();
             this.SuspendLayout();
-            // 
-            // pnlTitulo
-            // 
             this.LM830pnlTitulo.Controls.Add(this.LM830lblTitulo);
             this.LM830pnlTitulo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830pnlTitulo.Dock = System.Windows.Forms.DockStyle.Top;
@@ -56,9 +42,6 @@
             this.LM830pnlTitulo.Name = "LM830pnlTitulo";
             this.LM830pnlTitulo.Size = new System.Drawing.Size(860, 45);
             this.LM830pnlTitulo.TabIndex = 0;
-            // 
-            // lblTitulo
-            // 
             this.LM830lblTitulo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblTitulo.ForeColor = System.Drawing.Color.White;
             this.LM830lblTitulo.AutoSize = true;
@@ -66,27 +49,18 @@
             this.LM830lblTitulo.Name = "LM830lblTitulo";
             this.LM830lblTitulo.TabIndex = 1;
             this.LM830lblTitulo.Text = "Entregar premio";
-            // 
-            // lblDni
-            // 
             this.LM830lblDni.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblDni.Location = new System.Drawing.Point(20, 66);
             this.LM830lblDni.Name = "LM830lblDni";
             this.LM830lblDni.Size = new System.Drawing.Size(40, 20);
             this.LM830lblDni.TabIndex = 2;
             this.LM830lblDni.Text = "DNI";
-            // 
-            // txtDni
-            // 
             this.LM830txtDni.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830txtDni.MaxLength = 8;
             this.LM830txtDni.Location = new System.Drawing.Point(65, 63);
             this.LM830txtDni.Name = "LM830txtDni";
             this.LM830txtDni.Size = new System.Drawing.Size(130, 22);
             this.LM830txtDni.TabIndex = 3;
-            // 
-            // btnBuscar
-            // 
             this.LM830btnBuscar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnBuscar.UseVisualStyleBackColor = false;
             this.LM830btnBuscar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -101,9 +75,6 @@
             this.LM830btnBuscar.TabIndex = 4;
             this.LM830btnBuscar.Text = "Buscar";
             this.LM830btnBuscar.Click += new System.EventHandler(this.LM830btnBuscar_Click);
-            // 
-            // btnTodos
-            // 
             this.LM830btnTodos.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnTodos.UseVisualStyleBackColor = true;
             this.LM830btnTodos.Location = new System.Drawing.Point(315, 59);
@@ -112,18 +83,12 @@
             this.LM830btnTodos.TabIndex = 5;
             this.LM830btnTodos.Text = "Ver todos";
             this.LM830btnTodos.Click += new System.EventHandler(this.LM830btnTodos_Click);
-            // 
-            // lblAutorizados
-            // 
             this.LM830lblAutorizados.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblAutorizados.Location = new System.Drawing.Point(20, 100);
             this.LM830lblAutorizados.Name = "LM830lblAutorizados";
             this.LM830lblAutorizados.Size = new System.Drawing.Size(500, 20);
             this.LM830lblAutorizados.TabIndex = 6;
             this.LM830lblAutorizados.Text = "Canjes autorizados para entregar";
-            // 
-            // dgvAutorizados
-            // 
             this.LM830dgvAutorizados.AllowUserToAddRows = false;
             this.LM830dgvAutorizados.AllowUserToDeleteRows = false;
             this.LM830dgvAutorizados.ReadOnly = true;
@@ -141,9 +106,6 @@
             this.LM830dgvAutorizados.Size = new System.Drawing.Size(820, 250);
             this.LM830dgvAutorizados.TabIndex = 7;
             this.LM830dgvAutorizados.SelectionChanged += new System.EventHandler(this.LM830dgvAutorizados_SelectionChanged);
-            // 
-            // grpDetalle
-            // 
             this.LM830grpDetalle.Controls.Add(this.LM830lblClienteDatos);
             this.LM830grpDetalle.Controls.Add(this.LM830lblPremioDatos);
             this.LM830grpDetalle.Controls.Add(this.LM830lblSaldoDatos);
@@ -154,36 +116,24 @@
             this.LM830grpDetalle.Size = new System.Drawing.Size(820, 115);
             this.LM830grpDetalle.TabIndex = 8;
             this.LM830grpDetalle.Text = "Detalle";
-            // 
-            // lblClienteDatos
-            // 
             this.LM830lblClienteDatos.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblClienteDatos.Location = new System.Drawing.Point(15, 25);
             this.LM830lblClienteDatos.Name = "LM830lblClienteDatos";
             this.LM830lblClienteDatos.Size = new System.Drawing.Size(790, 20);
             this.LM830lblClienteDatos.TabIndex = 9;
             this.LM830lblClienteDatos.Text = "-";
-            // 
-            // lblPremioDatos
-            // 
             this.LM830lblPremioDatos.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblPremioDatos.Location = new System.Drawing.Point(15, 55);
             this.LM830lblPremioDatos.Name = "LM830lblPremioDatos";
             this.LM830lblPremioDatos.Size = new System.Drawing.Size(790, 20);
             this.LM830lblPremioDatos.TabIndex = 10;
             this.LM830lblPremioDatos.Text = "-";
-            // 
-            // lblSaldoDatos
-            // 
             this.LM830lblSaldoDatos.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblSaldoDatos.Location = new System.Drawing.Point(15, 85);
             this.LM830lblSaldoDatos.Name = "LM830lblSaldoDatos";
             this.LM830lblSaldoDatos.Size = new System.Drawing.Size(790, 20);
             this.LM830lblSaldoDatos.TabIndex = 11;
             this.LM830lblSaldoDatos.Text = "-";
-            // 
-            // btnEntregar
-            // 
             this.LM830btnEntregar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnEntregar.UseVisualStyleBackColor = false;
             this.LM830btnEntregar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -198,9 +148,6 @@
             this.LM830btnEntregar.TabIndex = 12;
             this.LM830btnEntregar.Text = "Entregar premio";
             this.LM830btnEntregar.Click += new System.EventHandler(this.LM830btnEntregar_Click);
-            // 
-            // btnVolver
-            // 
             this.LM830btnVolver.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnVolver.UseVisualStyleBackColor = true;
             this.LM830btnVolver.Location = new System.Drawing.Point(730, 545);
@@ -209,9 +156,6 @@
             this.LM830btnVolver.TabIndex = 13;
             this.LM830btnVolver.Text = "Volver";
             this.LM830btnVolver.Click += new System.EventHandler(this.LM830btnVolver_Click);
-            // 
-            // frmEntregarPremio
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;

@@ -45,8 +45,8 @@ namespace LM830DAL.LM830RFN1
                     LM830r.LM830IdReclamo = (int)LM830cmd.ExecuteScalar();
                 }
 
-                LM830r.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830r.LM830CadenaDVH());
-                LM830ActualizarDVH(LM830r.LM830IdReclamo, LM830r.LM830DVH, LM830_sqlserver, LM830tx);
+                string LM830dvh_r = LM830DigitoVerificador.LM830CalcularDVH(LM830r.LM830CadenaDVH());
+                LM830ActualizarDVH(LM830r.LM830IdReclamo, LM830dvh_r, LM830_sqlserver, LM830tx);
 
                 LM830tx.Commit();
             }
@@ -90,7 +90,6 @@ namespace LM830DAL.LM830RFN1
                             LM830Motivo = LM830dr.GetString(3),
                             LM830Estado = LM830EnumTexto.LM830DesdeTexto<LM830EstadoReclamo>(LM830dr.GetString(4)),
                             LM830Vendedor = new LM830Usuario { LM830DNI = LM830dr.GetString(5) },
-                            LM830DVH = LM830dr.GetString(6),
                             LM830Venta = new LM830Venta
                             {
                                 LM830IdVenta = LM830dr.GetInt32(7),
@@ -108,7 +107,6 @@ namespace LM830DAL.LM830RFN1
                                 LM830Email = LM830dr.GetString(16),
                                 LM830Telefono = LM830dr.GetString(17),
                                 LM830FechaInscripcion = LM830dr.GetDateTime(18),
-                                LM830DVH = LM830dr.GetString(19),
                                 LM830Nivel = new LM830Nivel
                                 {
                                     LM830IdNivel = LM830dr.GetInt32(20),
@@ -134,7 +132,7 @@ namespace LM830DAL.LM830RFN1
             SqlTransaction LM830tx = LM830_sqlserver.BeginTransaction();
             try
             {
-                LM830r.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830r.LM830CadenaDVH());
+                string LM830dvh_r = LM830DigitoVerificador.LM830CalcularDVH(LM830r.LM830CadenaDVH());
                 using (var LM830cmd = new SqlCommand(@"UPDATE Reclamo
                                                   SET estado = @estado, dniSupervisor = @dniSupervisor,
                                                       motivoResolucion = @motivoRes, fechaResolucion = @fechaRes, DVH = @dvh
@@ -144,7 +142,7 @@ namespace LM830DAL.LM830RFN1
                     LM830cmd.Parameters.AddWithValue("@dniSupervisor", (object?)LM830r.LM830Supervisor?.LM830DNI ?? DBNull.Value);
                     LM830cmd.Parameters.AddWithValue("@motivoRes", (object?)LM830r.LM830MotivoResolucion ?? DBNull.Value);
                     LM830cmd.Parameters.AddWithValue("@fechaRes", (object?)LM830r.LM830FechaResolucion ?? DBNull.Value);
-                    LM830cmd.Parameters.AddWithValue("@dvh", LM830r.LM830DVH);
+                    LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_r);
                     LM830cmd.Parameters.AddWithValue("@id", LM830r.LM830IdReclamo);
                     if (LM830cmd.ExecuteNonQuery() == 0)
                         throw new Exception("El reclamo ya fue resuelto por otro usuario.");
@@ -196,7 +194,6 @@ namespace LM830DAL.LM830RFN1
                             LM830Supervisor = LM830dr.IsDBNull(8) ? null : new LM830Usuario { LM830DNI = LM830dr.GetString(8) },
                             LM830MotivoResolucion = LM830dr.IsDBNull(9) ? null : LM830dr.GetString(9),
                             LM830FechaResolucion = LM830dr.IsDBNull(10) ? (DateTime?)null : LM830dr.GetDateTime(10),
-                            LM830DVH = LM830dr.GetString(11)
                         });
                     }
                 }

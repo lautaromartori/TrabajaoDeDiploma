@@ -52,10 +52,10 @@ namespace LM830DAL.LM830RFN1
                 LM830l.LM830IdLote = (int)LM830cmd.ExecuteScalar();
             }
 
-            LM830l.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830l.LM830CadenaDVH());
+            string LM830dvh_l = LM830DigitoVerificador.LM830CalcularDVH(LM830l.LM830CadenaDVH());
             using (var LM830cmd = new SqlCommand("UPDATE LotePuntos SET DVH = @dvh WHERE idLote = @id", LM830cn, LM830tx))
             {
-                LM830cmd.Parameters.AddWithValue("@dvh", LM830l.LM830DVH);
+                LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_l);
                 LM830cmd.Parameters.AddWithValue("@id", LM830l.LM830IdLote);
                 LM830cmd.ExecuteNonQuery();
             }
@@ -63,12 +63,12 @@ namespace LM830DAL.LM830RFN1
 
         internal static void LM830ActualizarDisponibles(LM830LotePuntos LM830l, int LM830disponiblesAnteriores, SqlConnection LM830cn, SqlTransaction LM830tx)
         {
-            LM830l.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830l.LM830CadenaDVH());
+            string LM830dvh_l = LM830DigitoVerificador.LM830CalcularDVH(LM830l.LM830CadenaDVH());
             using (var LM830cmd = new SqlCommand(@"UPDATE LotePuntos SET puntosDisponibles = @disp, DVH = @dvh
                                               WHERE idLote = @id AND puntosDisponibles = @anterior", LM830cn, LM830tx))
             {
                 LM830cmd.Parameters.AddWithValue("@disp", LM830l.LM830PuntosDisponibles);
-                LM830cmd.Parameters.AddWithValue("@dvh", LM830l.LM830DVH);
+                LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_l);
                 LM830cmd.Parameters.AddWithValue("@id", LM830l.LM830IdLote);
                 LM830cmd.Parameters.AddWithValue("@anterior", LM830disponiblesAnteriores);
                 if (LM830cmd.ExecuteNonQuery() == 0)
@@ -125,7 +125,6 @@ namespace LM830DAL.LM830RFN1
             LM830FechaAcreditacion = LM830r.GetDateTime(6),
             LM830FechaVencimiento = LM830r.GetDateTime(7),
             LM830Origen = LM830EnumTexto.LM830DesdeTexto<LM830OrigenPuntos>(LM830r.GetString(8)),
-            LM830DVH = LM830r.GetString(9)
         };
     }
 }

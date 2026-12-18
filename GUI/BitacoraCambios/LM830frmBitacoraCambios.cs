@@ -9,7 +9,6 @@ using System.Windows.Forms;
 
 namespace LM830GUI.LM830BitacoraCambios
 {
-    
     public partial class LM830frmBitacoraCambios : Form, LM830IObserver
     {
         private readonly LM830BitacoraCambiosBLL LM830_bll = new LM830BitacoraCambiosBLL();
@@ -29,7 +28,6 @@ namespace LM830GUI.LM830BitacoraCambios
             LM830Buscar();
         }
 
-       
         private void LM830FiltrosPorDefecto()
         {
             LM830txtFiltro.Clear();
@@ -55,7 +53,6 @@ namespace LM830GUI.LM830BitacoraCambios
                 {
                     Fecha = LM830v.LM830FechaCambio.ToString("dd/MM/yyyy HH:mm:ss"),
                     Operacion = LM830v.LM830Operacion,
-                    Usuario = LM830v.LM830Usuario,
                     DNI = LM830v.LM830Dni,
                     Nombre = LM830v.LM830Nombre,
                     Apellido = LM830v.LM830Apellido,

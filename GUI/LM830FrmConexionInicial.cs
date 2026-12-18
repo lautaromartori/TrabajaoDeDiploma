@@ -1,4 +1,5 @@
 ﻿using Microsoft.Data.SqlClient;
+using LM830BLL;
 using LM830Servicios;
 using System;
 using System.Windows.Forms;
@@ -28,6 +29,9 @@ namespace LM830GUI
             foreach (var LM830instancia in LM830instancias)
                 LM830cmbServidor.Items.Add(LM830instancia);
 
+            if (!LM830cmbServidor.Items.Contains(LM830InstalacionBLL.LM830SERVIDOR_LOCAL))
+                LM830cmbServidor.Items.Add(LM830InstalacionBLL.LM830SERVIDOR_LOCAL);
+
             if (LM830cmbServidor.Items.Count > 0)
                 LM830cmbServidor.SelectedIndex = 0;
 
@@ -48,6 +52,19 @@ namespace LM830GUI
 
             try
             {
+                var LM830instalacion = new LM830InstalacionBLL();
+                if (!LM830instalacion.LM830ExisteBase(LM830servidor))
+                {
+                    if (!LM830instalacion.LM830HayScript())
+                        throw new Exception($"El servidor no tiene la base {LM830BASE_DATOS}.");
+                    if (MessageBox.Show($"El servidor no tiene la base {LM830BASE_DATOS}. ¿Crearla con los datos de prueba?", "Base de datos",
+                            MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
+                        return;
+                    Cursor = Cursors.WaitCursor;
+                    LM830instalacion.LM830CrearBase(LM830servidor);
+                    Cursor = Cursors.Default;
+                }
+
                 using (SqlConnection LM830conexion = new SqlConnection(LM830cadenaConexion))
                 {
                     LM830conexion.Open();
@@ -61,6 +78,7 @@ namespace LM830GUI
             }
             catch (Exception LM830ex)
             {
+                Cursor = Cursors.Default;
                 MessageBox.Show($"No se pudo conectar:\n{LM830ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }

@@ -5,10 +5,6 @@ using System.Windows.Forms;
 
 namespace LM830GUI.LM830RFN1
 {
-    // Texto de ayuda en gris dentro de un TextBox con el formato que se espera (por ejemplo "Ej.: V-00000001").
-    // Se ve mientras el campo está vacío y desaparece apenas se escribe; nunca forma parte de Text,
-    // así que no interfiere con las validaciones. .NET Framework 4.7.2 no trae PlaceholderText,
-    // por eso se dibuja encima del control al procesar WM_PAINT. Funciona en TextBox de una línea y multilínea.
     internal sealed class LM830Placeholder : NativeWindow
     {
         private const int LM830WM_PAINT = 0x000F;
@@ -30,7 +26,6 @@ namespace LM830GUI.LM830RFN1
             if (LM830textBox.IsHandleCreated) AssignHandle(LM830textBox.Handle);
         }
 
-        // Pone o cambia el texto de ayuda (se vuelve a llamar al cambiar el idioma).
         public static void LM830Poner(TextBox LM830textBox, string LM830texto)
         {
             if (LM830_activos.TryGetValue(LM830textBox, out LM830Placeholder? LM830existente))

@@ -1,0 +1,9 @@
+body{font-family:'Segoe UI',Arial,sans-serif;font-size:14px;color:#222;margin:22px 28px;line-height:1.5;background:#fff}
+h1{color:#2e7d32;font-size:22px;border-bottom:2px solid #c8e6c9;padding-bottom:6px;margin-top:0}
+h2{color:#1b5e20;font-size:16px;margin-top:22px}
+ol,ul{padding-left:22px} li{margin:4px 0}
+.nota{background:#f1f8e9;border-left:4px solid #7cb342;padding:8px 12px;margin:12px 0}
+.aviso{background:#fff8e1;border-left:4px solid #ffb300;padding:8px 12px;margin:12px 0}
+table{border-collapse:collapse;margin:8px 0} td,th{border:1px solid #c8e6c9;padding:5px 9px;text-align:left;vertical-align:top} th{background:#e8f5e9}
+.quien{color:#555;font-style:italic}
+a{color:#2e7d32}

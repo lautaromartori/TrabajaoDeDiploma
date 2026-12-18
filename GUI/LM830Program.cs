@@ -1,4 +1,5 @@
-﻿using LM830GUI.LM830RFN1;
+﻿using LM830BLL;
+using LM830GUI.LM830RFN1;
 using LM830Servicios;
 using System;
 using System.Collections.Generic;
@@ -15,8 +16,9 @@ namespace LM830GUI
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            Application.AddMessageFilter(new LM830FiltroAyuda());
 
-            if (!LM830ConexionConfig.LM830ExisteConfiguracion())
+            if (!LM830ConexionConfig.LM830ExisteConfiguracion() && !new LM830InstalacionBLL().LM830ConfigurarAutomatico())
             {
                 LM830FrmConexionInicial LM830frmConfig = new LM830FrmConexionInicial();
                 DialogResult LM830resultado = LM830frmConfig.ShowDialog();

@@ -17,7 +17,6 @@
         [System.ComponentModel.DisplayName("DVH")]
         public string LM830DVH { get; set; }
 
-
         [System.ComponentModel.DisplayName("FechaSolo")]
         public string LM830FechaSolo => LM830Fecha.ToString("dd/MM/yyyy");
         [System.ComponentModel.DisplayName("HoraSolo")]

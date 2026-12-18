@@ -18,10 +18,29 @@ namespace LM830GUI
     {
         int LM830posX, LM830posY;
         bool LM830arrastrando = false;
+        private readonly Button LM830btnAyuda = new Button();
+
         public LM830Menu()
         {
             InitializeComponent();
+            LM830AgregarBotonAyuda();
             LM830customMenu();
+        }
+
+        private void LM830AgregarBotonAyuda()
+        {
+            LM830btnAyuda.Dock = DockStyle.Top;
+            LM830btnAyuda.FlatStyle = FlatStyle.Flat;
+            LM830btnAyuda.FlatAppearance.BorderSize = 0;
+            LM830btnAyuda.FlatAppearance.MouseOverBackColor = LM830btnCambiarIdioma.FlatAppearance.MouseOverBackColor;
+            LM830btnAyuda.Font = LM830btnCambiarIdioma.Font;
+            LM830btnAyuda.ForeColor = LM830btnCambiarIdioma.ForeColor;
+            LM830btnAyuda.Size = new Size(200, 35);
+            LM830btnAyuda.Name = "LM830btnAyuda";
+            LM830btnAyuda.Text = "Ayuda (F1)";
+            LM830btnAyuda.Click += (LM830s, LM830e) => LM830Ayuda.LM830Mostrar(this);
+            LM830panelUsuarioSubmenu.Height += 35;
+            LM830panelUsuarioSubmenu.Controls.Add(LM830btnAyuda);
         }
         private void LM830customMenu()
         {
@@ -324,6 +343,7 @@ namespace LM830GUI
             LM830btnCambiarClave.Text = LM830LanguageManager.LM830Instance.LM830GetTraduction("btnCambiarClave");
             LM830btnLogout.Text = LM830LanguageManager.LM830Instance.LM830GetTraduction("btnLogout");
             LM830btnCambiarIdioma.Text = LM830LanguageManager.LM830Instance.LM830GetTraduction("btnCambiarIdioma");
+            LM830btnAyuda.Text = LM830LanguageManager.LM830Instance.LM830GetTraduction("btnAyuda");
 
             LM830btnGestion.Text = LM830LanguageManager.LM830Instance.LM830GetTraduction("btnGestion");
             LM830btnRegistrarCliente.Text = LM830LanguageManager.LM830Instance.LM830GetTraduction("RFN1_RegistrarCliente");

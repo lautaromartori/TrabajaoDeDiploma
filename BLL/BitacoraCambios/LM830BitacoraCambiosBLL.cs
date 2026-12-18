@@ -1,3 +1,4 @@
+using LM830DAL;
 using LM830BE.LM830BitacoraCambios;
 using LM830BE.LM830RFN1;
 using LM830DAL.LM830BitacoraCambios;
@@ -7,12 +8,13 @@ using System.Collections.Generic;
 
 namespace LM830BLL.LM830BitacoraCambios
 {
-    // Bitácora de cambios de la tabla maestra Cliente.
-    // El historial lo escriben los triggers de la base; acá se consulta y se restaura una versión.
     public class LM830BitacoraCambiosBLL
     {
         private readonly LM830BitacoraCambiosDAL LM830_dal = new LM830BitacoraCambiosDAL();
+        private const string LM830MODULO = "Bitacora de cambios";
+
         private readonly LM830DigitoVerificadorBLL LM830_digitoVerificadorBLL = new LM830DigitoVerificadorBLL();
+        private readonly LM830BitacoraBLL LM830_bitacoraBLL = new LM830BitacoraBLL();
 
         public List<LM830BitacoraCambioCliente> LM830ListarClientes(string? LM830dni, DateTime LM830desde, DateTime LM830hasta)
         {
@@ -24,7 +26,6 @@ namespace LM830BLL.LM830BitacoraCambios
         {
             if (LM830version.LM830Activo) throw new Exception("La versión elegida ya es la vigente.");
 
-            
             var LM830cliente = new LM830Cliente
             {
                 LM830IdCliente = LM830version.LM830IdCliente,
@@ -40,6 +41,7 @@ namespace LM830BLL.LM830BitacoraCambios
 
             LM830_dal.LM830RestaurarCliente(LM830version, LM830dvh);
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_Cliente();
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, $"Restaurar version {LM830version.LM830IdCambio} del cliente DNI {LM830version.LM830Dni}", 2);
         }
 
         private static void LM830ValidarFechas(DateTime LM830desde, DateTime LM830hasta)

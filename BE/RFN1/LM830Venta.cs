@@ -16,7 +16,6 @@ namespace LM830BE.LM830RFN1
         private List<LM830DetalleVenta> LM830detalle = new List<LM830DetalleVenta>();
         private bool LM830tieneLote;
         private LM830LotePuntos? LM830lote;
-        private string LM830dvh = "";
 
         public int LM830IdVenta { get => LM830idVenta; set => LM830idVenta = value; }
         public string LM830NroComprobante { get => LM830nroComprobante; set => LM830nroComprobante = value; }
@@ -27,13 +26,7 @@ namespace LM830BE.LM830RFN1
         public int LM830PuntosAcreditados { get => LM830puntosAcreditados; set => LM830puntosAcreditados = value; }
         public List<LM830DetalleVenta> LM830Detalle { get => LM830detalle; set => LM830detalle = value; }
         public bool LM830TieneLote { get => LM830tieneLote; set => LM830tieneLote = value; }
-        public string LM830DVH { get => LM830dvh; set => LM830dvh = value; }
 
         public LM830LotePuntos? LM830Lote { get => LM830lote; set => LM830lote = value; }
-
-        public string LM830CadenaDVH() =>
-            LM830FormatoDV.LM830Entero(LM830IdVenta) + LM830NroComprobante + LM830FormatoDV.LM830FechaHora(LM830Fecha) +
-            LM830FormatoDV.LM830Entero(LM830Cliente?.LM830IdCliente) + LM830FormatoDV.LM830Texto(LM830Vendedor?.LM830DNI) +
-            LM830FormatoDV.LM830Importe(LM830Total) + LM830FormatoDV.LM830Entero(LM830PuntosAcreditados);
     }
 }

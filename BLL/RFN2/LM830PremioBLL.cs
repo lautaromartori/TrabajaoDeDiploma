@@ -8,12 +8,19 @@ namespace LM830BLL.LM830RFN2
 {
     public class LM830PremioBLL
     {
+        private const string LM830MODULO = "Premios";
+
         private readonly LM830PremioDAL LM830_premioDAL = new LM830PremioDAL();
+        private readonly LM830BitacoraBLL LM830_bitacoraBLL = new LM830BitacoraBLL();
 
         public List<LM830Premio> LM830Listar() => LM830_premioDAL.LM830Listar();
 
-        public List<LM830Premio> LM830ListarCanjeables(int LM830saldoDisponible) =>
-            LM830saldoDisponible <= 0 ? new List<LM830Premio>() : LM830_premioDAL.LM830ListarCanjeables(LM830saldoDisponible);
+        public List<LM830Premio> LM830ListarCanjeables(int LM830saldoDisponible)
+        {
+            List<LM830Premio> LM830premios = LM830saldoDisponible <= 0 ? new List<LM830Premio>() : LM830_premioDAL.LM830ListarCanjeables(LM830saldoDisponible);
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, $"Consultar premios canjeables (saldo disponible {LM830saldoDisponible} pts)", 1);
+            return LM830premios;
+        }
 
         public LM830Premio? LM830Obtener(int LM830idPremio) => LM830_premioDAL.LM830Obtener(LM830idPremio);
 
@@ -24,15 +31,21 @@ namespace LM830BLL.LM830RFN2
         {
             LM830Validar(LM830p);
             LM830_premioDAL.LM830Insertar(LM830p);
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, "Agregar premio " + LM830p.LM830Nombre, 1);
         }
 
         public void LM830Modificar(LM830Premio LM830p)
         {
             LM830Validar(LM830p);
             LM830_premioDAL.LM830Modificar(LM830p);
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, "Modificar premio " + LM830p.LM830Nombre, 1);
         }
 
-        public void LM830Eliminar(LM830Premio LM830p) => LM830_premioDAL.LM830Eliminar(LM830p.LM830IdPremio);
+        public void LM830Eliminar(LM830Premio LM830p)
+        {
+            LM830_premioDAL.LM830Eliminar(LM830p.LM830IdPremio);
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, "Eliminar premio " + LM830p.LM830Nombre, 2);
+        }
 
         private static void LM830Validar(LM830Premio LM830p)
         {

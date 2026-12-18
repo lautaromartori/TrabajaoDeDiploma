@@ -24,7 +24,6 @@ namespace LM830BE.LM830RFN2
         private string? LM830motivoAnulacion;
         private DateTime? LM830fechaAnulacion;
         private List<LM830DetalleCanje> LM830detalle = new List<LM830DetalleCanje>();
-        private string LM830dvh = "";
 
         public int LM830IdCanje { get => LM830idCanje; set => LM830idCanje = value; }
         public string LM830NroCanje { get => LM830nroCanje; set => LM830nroCanje = value; }
@@ -43,13 +42,5 @@ namespace LM830BE.LM830RFN2
         public string? LM830MotivoAnulacion { get => LM830motivoAnulacion; set => LM830motivoAnulacion = value; }
         public DateTime? LM830FechaAnulacion { get => LM830fechaAnulacion; set => LM830fechaAnulacion = value; }
         public List<LM830DetalleCanje> LM830Detalle { get => LM830detalle; set => LM830detalle = value; }
-        public string LM830DVH { get => LM830dvh; set => LM830dvh = value; }
-
-        public string LM830CadenaDVH() =>
-            LM830FormatoDV.LM830Entero(LM830IdCanje) + LM830NroCanje + LM830FormatoDV.LM830Entero(LM830Cliente.LM830IdCliente) + LM830FormatoDV.LM830Entero(LM830Premio.LM830IdPremio) +
-            LM830FormatoDV.LM830Entero(LM830PuntosRequeridos) + LM830FormatoDV.LM830Importe(LM830ValorReferencia) + LM830FormatoDV.LM830FechaHora(LM830FechaSolicitud) +
-            LM830Estado.LM830ATexto() + LM830FormatoDV.LM830Texto(LM830Vendedor?.LM830DNI) + LM830FormatoDV.LM830Texto(LM830Supervisor?.LM830DNI) +
-            LM830FormatoDV.LM830Texto(LM830MotivoResolucion) + LM830FormatoDV.LM830FechaHora(LM830FechaResolucion) + LM830FormatoDV.LM830FechaHora(LM830FechaEntrega) +
-            LM830FormatoDV.LM830Texto(LM830SupervisorAnulacion?.LM830DNI) + LM830FormatoDV.LM830Texto(LM830MotivoAnulacion) + LM830FormatoDV.LM830FechaHora(LM830FechaAnulacion);
     }
 }

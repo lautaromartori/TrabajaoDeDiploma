@@ -13,6 +13,7 @@ namespace LM830BLL.LM830RFN1
         private readonly LM830VentaDAL LM830_ventaDAL = new LM830VentaDAL();
         private readonly LM830NivelBLL LM830_nivelBLL = new LM830NivelBLL();
         private readonly LM830DigitoVerificadorBLL LM830_digitoVerificadorBLL = new LM830DigitoVerificadorBLL();
+        private readonly LM830BitacoraBLL LM830_bitacoraBLL = new LM830BitacoraBLL();
 
         public LM830Venta LM830VentaActual { get; private set; } = new LM830Venta();
 
@@ -115,7 +116,6 @@ namespace LM830BLL.LM830RFN1
                     LM830NivelAnterior = LM830nivelActual;
                 }
                 LM830v.LM830Cliente.LM830Nivel = LM830nivelNuevo;
-                LM830v.LM830Cliente.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830v.LM830Cliente.LM830CadenaDVH());
             }
 
             try
@@ -136,6 +136,7 @@ namespace LM830BLL.LM830RFN1
                 LM830_digitoVerificadorBLL.LM830RecalcularDVV_LotePuntos();
                 LM830_digitoVerificadorBLL.LM830RecalcularDVV_Cliente();
             }
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, $"Registrar venta {LM830v.LM830NroComprobante} ({LM830v.LM830PuntosAcreditados} pts)", 1);
         }
 
         private static LM830LotePuntos LM830ArmarLote(LM830Venta LM830v)
@@ -158,7 +159,6 @@ namespace LM830BLL.LM830RFN1
             if (LM830nro.Length == 0) return null;
             return LM830_ventaDAL.LM830ObtenerPorNro(LM830nro);
         }
-
 
         internal static string LM830Recortar(string LM830texto, int LM830largo) =>
             LM830texto.Length <= LM830largo ? LM830texto : LM830texto.Substring(0, LM830largo);

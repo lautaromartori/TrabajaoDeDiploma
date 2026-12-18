@@ -16,7 +16,7 @@ namespace LM830BLL.LM830RFN1
         public static void LM830Cargar()
         {
             LM830ProgramaPuntos LM830programa = new LM830ProgramaPuntosDAL().LM830ObtenerVigente();
-            LM830programa.LM830Niveles = new LM830NivelDAL().LM830Listar();
+            LM830programa.LM830Niveles = new LM830NivelDAL().LM830Listar(LM830programa.LM830IdPrograma);
             LM830_actual = LM830programa;
         }
     }

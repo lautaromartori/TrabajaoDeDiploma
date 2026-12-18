@@ -2,15 +2,8 @@
 {
     partial class LM830frmComprobantes
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer LM830components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool LM830disposing)
         {
             if (LM830disposing && (LM830components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             this.LM830pnlTitulo = new System.Windows.Forms.Panel();
@@ -49,9 +38,6 @@
             this.LM830grpDatos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.LM830dgvItems)).BeginInit();
             this.SuspendLayout();
-            // 
-            // pnlTitulo
-            // 
             this.LM830pnlTitulo.Controls.Add(this.LM830lblTitulo);
             this.LM830pnlTitulo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830pnlTitulo.Dock = System.Windows.Forms.DockStyle.Top;
@@ -59,9 +45,6 @@
             this.LM830pnlTitulo.Name = "LM830pnlTitulo";
             this.LM830pnlTitulo.Size = new System.Drawing.Size(820, 45);
             this.LM830pnlTitulo.TabIndex = 0;
-            // 
-            // lblTitulo
-            // 
             this.LM830lblTitulo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblTitulo.ForeColor = System.Drawing.Color.White;
             this.LM830lblTitulo.AutoSize = true;
@@ -69,27 +52,18 @@
             this.LM830lblTitulo.Name = "LM830lblTitulo";
             this.LM830lblTitulo.TabIndex = 1;
             this.LM830lblTitulo.Text = "Comprobantes";
-            // 
-            // lblNro
-            // 
             this.LM830lblNro.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblNro.Location = new System.Drawing.Point(20, 65);
             this.LM830lblNro.Name = "LM830lblNro";
             this.LM830lblNro.Size = new System.Drawing.Size(120, 20);
             this.LM830lblNro.TabIndex = 2;
             this.LM830lblNro.Text = "Nro. comprobante";
-            // 
-            // txtNro
-            // 
             this.LM830txtNro.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830txtNro.MaxLength = 20;
             this.LM830txtNro.Location = new System.Drawing.Point(145, 62);
             this.LM830txtNro.Name = "LM830txtNro";
             this.LM830txtNro.Size = new System.Drawing.Size(160, 22);
             this.LM830txtNro.TabIndex = 3;
-            // 
-            // btnBuscar
-            // 
             this.LM830btnBuscar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnBuscar.UseVisualStyleBackColor = false;
             this.LM830btnBuscar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -104,9 +78,6 @@
             this.LM830btnBuscar.TabIndex = 4;
             this.LM830btnBuscar.Text = "Buscar";
             this.LM830btnBuscar.Click += new System.EventHandler(this.LM830btnBuscar_Click);
-            // 
-            // btnImportar
-            // 
             this.LM830btnImportar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnImportar.UseVisualStyleBackColor = true;
             this.LM830btnImportar.Location = new System.Drawing.Point(580, 58);
@@ -115,9 +86,6 @@
             this.LM830btnImportar.TabIndex = 5;
             this.LM830btnImportar.Text = "Abrir archivo (XML / JSON)";
             this.LM830btnImportar.Click += new System.EventHandler(this.LM830btnImportar_Click);
-            // 
-            // grpDatos
-            // 
             this.LM830grpDatos.Controls.Add(this.LM830lblNroDatos);
             this.LM830grpDatos.Controls.Add(this.LM830lblFechaDatos);
             this.LM830grpDatos.Controls.Add(this.LM830lblClienteDatos);
@@ -129,45 +97,30 @@
             this.LM830grpDatos.Size = new System.Drawing.Size(780, 125);
             this.LM830grpDatos.TabIndex = 6;
             this.LM830grpDatos.Text = "Comprobante";
-            // 
-            // lblNroDatos
-            // 
             this.LM830lblNroDatos.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblNroDatos.Location = new System.Drawing.Point(15, 25);
             this.LM830lblNroDatos.Name = "LM830lblNroDatos";
             this.LM830lblNroDatos.Size = new System.Drawing.Size(750, 20);
             this.LM830lblNroDatos.TabIndex = 7;
             this.LM830lblNroDatos.Text = "-";
-            // 
-            // lblFechaDatos
-            // 
             this.LM830lblFechaDatos.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblFechaDatos.Location = new System.Drawing.Point(15, 50);
             this.LM830lblFechaDatos.Name = "LM830lblFechaDatos";
             this.LM830lblFechaDatos.Size = new System.Drawing.Size(750, 20);
             this.LM830lblFechaDatos.TabIndex = 8;
             this.LM830lblFechaDatos.Text = "-";
-            // 
-            // lblClienteDatos
-            // 
             this.LM830lblClienteDatos.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblClienteDatos.Location = new System.Drawing.Point(15, 75);
             this.LM830lblClienteDatos.Name = "LM830lblClienteDatos";
             this.LM830lblClienteDatos.Size = new System.Drawing.Size(750, 20);
             this.LM830lblClienteDatos.TabIndex = 9;
             this.LM830lblClienteDatos.Text = "-";
-            // 
-            // lblTotalesDatos
-            // 
             this.LM830lblTotalesDatos.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblTotalesDatos.Location = new System.Drawing.Point(15, 100);
             this.LM830lblTotalesDatos.Name = "LM830lblTotalesDatos";
             this.LM830lblTotalesDatos.Size = new System.Drawing.Size(750, 20);
             this.LM830lblTotalesDatos.TabIndex = 10;
             this.LM830lblTotalesDatos.Text = "-";
-            // 
-            // lblOrigen
-            // 
             this.LM830lblOrigen.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblOrigen.ForeColor = System.Drawing.Color.DimGray;
             this.LM830lblOrigen.Location = new System.Drawing.Point(20, 232);
@@ -175,9 +128,6 @@
             this.LM830lblOrigen.Size = new System.Drawing.Size(780, 20);
             this.LM830lblOrigen.TabIndex = 11;
             this.LM830lblOrigen.Text = "";
-            // 
-            // dgvItems
-            // 
             this.LM830dgvItems.AllowUserToAddRows = false;
             this.LM830dgvItems.AllowUserToDeleteRows = false;
             this.LM830dgvItems.ReadOnly = true;
@@ -194,9 +144,6 @@
             this.LM830dgvItems.Name = "LM830dgvItems";
             this.LM830dgvItems.Size = new System.Drawing.Size(780, 315);
             this.LM830dgvItems.TabIndex = 12;
-            // 
-            // btnPdf
-            // 
             this.LM830btnPdf.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnPdf.UseVisualStyleBackColor = false;
             this.LM830btnPdf.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -211,9 +158,6 @@
             this.LM830btnPdf.TabIndex = 13;
             this.LM830btnPdf.Text = "Generar PDF";
             this.LM830btnPdf.Click += new System.EventHandler(this.LM830btnPdf_Click);
-            // 
-            // btnXml
-            // 
             this.LM830btnXml.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnXml.UseVisualStyleBackColor = true;
             this.LM830btnXml.Location = new System.Drawing.Point(180, 595);
@@ -222,9 +166,6 @@
             this.LM830btnXml.TabIndex = 14;
             this.LM830btnXml.Text = "Exportar XML";
             this.LM830btnXml.Click += new System.EventHandler(this.LM830btnXml_Click);
-            // 
-            // btnJson
-            // 
             this.LM830btnJson.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnJson.UseVisualStyleBackColor = true;
             this.LM830btnJson.Location = new System.Drawing.Point(340, 595);
@@ -233,9 +174,6 @@
             this.LM830btnJson.TabIndex = 15;
             this.LM830btnJson.Text = "Exportar JSON";
             this.LM830btnJson.Click += new System.EventHandler(this.LM830btnJson_Click);
-            // 
-            // btnVolver
-            // 
             this.LM830btnVolver.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830btnVolver.UseVisualStyleBackColor = true;
             this.LM830btnVolver.Location = new System.Drawing.Point(690, 595);
@@ -244,9 +182,6 @@
             this.LM830btnVolver.TabIndex = 16;
             this.LM830btnVolver.Text = "Volver";
             this.LM830btnVolver.Click += new System.EventHandler(this.LM830btnVolver_Click);
-            // 
-            // frmComprobantes
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;

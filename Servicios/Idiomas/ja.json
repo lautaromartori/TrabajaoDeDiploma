@@ -11,6 +11,7 @@
   "btnReLogin": "再ログイン",
   "btnCambiarClave": "パスワード変更",
   "btnLogout": "ログアウト",
+  "btnAyuda": "ヘルプ (F1)",
   "btnCambiarIdioma": "言語変更",
   "YaHaySesionActiva": "既にセッションが開始されています。新しいセッションを開始する前にログアウトしてください。",
   "Informacion": "情報",

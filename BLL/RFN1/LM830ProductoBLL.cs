@@ -7,7 +7,10 @@ namespace LM830BLL.LM830RFN1
 {
     public class LM830ProductoBLL
     {
+        private const string LM830MODULO = "Productos";
+
         private readonly LM830ProductoDAL LM830_productoDAL = new LM830ProductoDAL();
+        private readonly LM830BitacoraBLL LM830_bitacoraBLL = new LM830BitacoraBLL();
 
         public LM830Producto? LM830Buscar(string LM830nombre)
         {
@@ -24,15 +27,21 @@ namespace LM830BLL.LM830RFN1
         {
             LM830Validar(LM830p);
             LM830_productoDAL.LM830Insertar(LM830p);
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, "Agregar producto " + LM830p.LM830Nombre, 1);
         }
 
         public void LM830Modificar(LM830Producto LM830p)
         {
             LM830Validar(LM830p);
             LM830_productoDAL.LM830Modificar(LM830p);
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, "Modificar producto " + LM830p.LM830Nombre, 1);
         }
 
-        public void LM830Eliminar(LM830Producto LM830p) => LM830_productoDAL.LM830Eliminar(LM830p.LM830IdProducto);
+        public void LM830Eliminar(LM830Producto LM830p)
+        {
+            LM830_productoDAL.LM830Eliminar(LM830p.LM830IdProducto);
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, "Eliminar producto " + LM830p.LM830Nombre, 2);
+        }
 
         private static void LM830Validar(LM830Producto LM830p)
         {

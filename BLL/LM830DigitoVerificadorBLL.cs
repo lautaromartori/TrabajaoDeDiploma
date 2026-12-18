@@ -92,7 +92,7 @@ namespace LM830BLL
                 LM830Col<LM830Familia>("Nombre", LM830x => LM830x.LM830Nombre));
 
             yield return new LM830TablaDV<LM830Cliente>("Cliente", "idCliente", LM830_controlDVDal,
-                () => LM830_clienteDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdCliente.ToString("D10"), LM830x => LM830x.LM830DVH, LM830x => LM830x.LM830CadenaDVH(),
+                () => LM830_clienteDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdCliente.ToString("D10"), null, LM830x => LM830x.LM830CadenaDVH(),
                 (LM830x, LM830dvh) => LM830_clienteDal.LM830ActualizarDVH(LM830x.LM830IdCliente, LM830dvh),
                 LM830Col<LM830Cliente>("idCliente", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdCliente)),
                 LM830Col<LM830Cliente>("dni", LM830x => LM830x.LM830Dni),
@@ -104,7 +104,7 @@ namespace LM830BLL
                 LM830Col<LM830Cliente>("idNivel", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830Nivel.LM830IdNivel)));
 
             yield return new LM830TablaDV<LM830Venta>("Venta", "idVenta", LM830_controlDVDal,
-                () => LM830_ventaDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdVenta.ToString("D10"), LM830x => LM830x.LM830DVH, LM830x => LM830x.LM830CadenaDVH(),
+                () => LM830_ventaDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdVenta.ToString("D10"), null, LM830x => LM830x.LM830CadenaDVH(),
                 (LM830x, LM830dvh) => LM830_ventaDal.LM830ActualizarDVH(LM830x.LM830IdVenta, LM830dvh),
                 LM830Col<LM830Venta>("idVenta", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdVenta)),
                 LM830Col<LM830Venta>("nroComprobante", LM830x => LM830x.LM830NroComprobante),
@@ -115,7 +115,7 @@ namespace LM830BLL
                 LM830Col<LM830Venta>("puntosAcreditados", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830PuntosAcreditados)));
 
             yield return new LM830TablaDV<LM830DetalleVenta>("DetalleVenta", "idDetalle", LM830_controlDVDal,
-                () => LM830_ventaDal.LM830ListarDetalleParaDV(), LM830x => LM830x.LM830IdDetalle.ToString("D10"), LM830x => LM830x.LM830DVH, LM830x => LM830x.LM830CadenaDVH(),
+                () => LM830_ventaDal.LM830ListarDetalleParaDV(), LM830x => LM830x.LM830IdDetalle.ToString("D10"), null, LM830x => LM830x.LM830CadenaDVH(),
                 (LM830x, LM830dvh) => LM830_ventaDal.LM830ActualizarDVHDetalle(LM830x.LM830IdDetalle, LM830dvh),
                 LM830Col<LM830DetalleVenta>("idDetalle", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdDetalle)),
                 LM830Col<LM830DetalleVenta>("idVenta", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdVenta)),
@@ -126,7 +126,7 @@ namespace LM830BLL
                 LM830Col<LM830DetalleVenta>("puntosCalculados", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830PuntosCalculados)));
 
             yield return new LM830TablaDV<LM830Reclamo>("Reclamo", "idReclamo", LM830_controlDVDal,
-                () => LM830_reclamoDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdReclamo.ToString("D10"), LM830x => LM830x.LM830DVH, LM830x => LM830x.LM830CadenaDVH(),
+                () => LM830_reclamoDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdReclamo.ToString("D10"), null, LM830x => LM830x.LM830CadenaDVH(),
                 (LM830x, LM830dvh) => LM830_reclamoDal.LM830ActualizarDVH(LM830x.LM830IdReclamo, LM830dvh),
                 LM830Col<LM830Reclamo>("idReclamo", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdReclamo)),
                 LM830Col<LM830Reclamo>("idCliente", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830Cliente.LM830IdCliente)),
@@ -141,7 +141,7 @@ namespace LM830BLL
                 LM830Col<LM830Reclamo>("fechaResolucion", LM830x => LM830FormatoDV.LM830FechaHora(LM830x.LM830FechaResolucion)));
 
             yield return new LM830TablaDV<LM830LotePuntos>("LotePuntos", "idLote", LM830_controlDVDal,
-                () => LM830_loteDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdLote.ToString("D10"), LM830x => LM830x.LM830DVH, LM830x => LM830x.LM830CadenaDVH(),
+                () => LM830_loteDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdLote.ToString("D10"), null, LM830x => LM830x.LM830CadenaDVH(),
                 (LM830x, LM830dvh) => LM830_loteDal.LM830ActualizarDVH(LM830x.LM830IdLote, LM830dvh),
                 LM830Col<LM830LotePuntos>("idLote", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdLote)),
                 LM830Col<LM830LotePuntos>("idCliente", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdCliente)),
@@ -154,7 +154,7 @@ namespace LM830BLL
                 LM830Col<LM830LotePuntos>("origen", LM830x => LM830x.LM830Origen.LM830ATexto()));
 
             yield return new LM830TablaDV<LM830Canje>("Canje", "idCanje", LM830_controlDVDal,
-                () => LM830_canjeDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdCanje.ToString("D10"), LM830x => LM830x.LM830DVH, LM830x => LM830x.LM830CadenaDVH(),
+                () => LM830_canjeDal.LM830ListarParaDV(), LM830x => LM830x.LM830IdCanje.ToString("D10"), null, LM830x => LM830x.LM830CadenaDVH(),
                 (LM830x, LM830dvh) => LM830_canjeDal.LM830ActualizarDVH(LM830x.LM830IdCanje, LM830dvh),
                 LM830Col<LM830Canje>("idCanje", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdCanje)),
                 LM830Col<LM830Canje>("nroCanje", LM830x => LM830x.LM830NroCanje),
@@ -174,7 +174,7 @@ namespace LM830BLL
                 LM830Col<LM830Canje>("fechaAnulacion", LM830x => LM830FormatoDV.LM830FechaHora(LM830x.LM830FechaAnulacion)));
 
             yield return new LM830TablaDV<LM830DetalleCanje>("DetalleCanje", "idDetalleCanje", LM830_controlDVDal,
-                () => LM830_canjeDal.LM830ListarDetalleParaDV(), LM830x => LM830x.LM830IdDetalleCanje.ToString("D10"), LM830x => LM830x.LM830DVH, LM830x => LM830x.LM830CadenaDVH(),
+                () => LM830_canjeDal.LM830ListarDetalleParaDV(), LM830x => LM830x.LM830IdDetalleCanje.ToString("D10"), null, LM830x => LM830x.LM830CadenaDVH(),
                 (LM830x, LM830dvh) => LM830_canjeDal.LM830ActualizarDVHDetalle(LM830x.LM830IdDetalleCanje, LM830dvh),
                 LM830Col<LM830DetalleCanje>("idDetalleCanje", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdDetalleCanje)),
                 LM830Col<LM830DetalleCanje>("idCanje", LM830x => LM830FormatoDV.LM830Entero(LM830x.LM830IdCanje)),
@@ -291,13 +291,13 @@ namespace LM830BLL
             private readonly LM830DigitoVerificadorDAL LM830_dal;
             private readonly Func<List<LM830T>> LM830_listar;
             private readonly Func<LM830T, string> LM830_clave;
-            private readonly Func<LM830T, string> LM830_dvhGuardado;
+            private readonly Func<LM830T, string>? LM830_dvhGuardado;
             private readonly Func<LM830T, string> LM830_cadenaDVH;
             private readonly Action<LM830T, string> LM830_actualizarDVH;
             private readonly KeyValuePair<string, Func<LM830T, string>>[] LM830_columnas;
 
             public LM830TablaDV(string LM830nombre, string LM830columnaPK, LM830DigitoVerificadorDAL LM830dal, Func<List<LM830T>> LM830listar,
-                           Func<LM830T, string> LM830clave, Func<LM830T, string> LM830dvhGuardado, Func<LM830T, string> LM830cadenaDVH,
+                           Func<LM830T, string> LM830clave, Func<LM830T, string>? LM830dvhGuardado, Func<LM830T, string> LM830cadenaDVH,
                            Action<LM830T, string> LM830actualizarDVH, params KeyValuePair<string, Func<LM830T, string>>[] LM830columnas)
             {
                 LM830Nombre = LM830nombre;
@@ -324,12 +324,20 @@ namespace LM830BLL
             private static string LM830DVV(IEnumerable<LM830T> LM830filas, Func<LM830T, string> LM830valor) =>
                 LM830DigitoVerificador.LM830CalcularDVV(LM830filas.Select(LM830f => LM830valor(LM830f) ?? "").ToList());
 
+            private Func<LM830T, string> LM830LectorDVH()
+            {
+                if (LM830_dvhGuardado != null) return LM830_dvhGuardado;
+                Dictionary<string, string> LM830guardados = LM830_dal.LM830ObtenerDVH(LM830Nombre, LM830_columnaPK);
+                return LM830fila => LM830guardados.TryGetValue(LM830PK(LM830fila), out string? LM830dvh) ? LM830dvh : "";
+            }
+
             public void LM830RecalcularDVH()
             {
+                Func<LM830T, string> LM830dvhGuardado = LM830LectorDVH();
                 foreach (LM830T LM830fila in LM830_listar())
                 {
                     string LM830dvh = LM830DVHCalculado(LM830fila);
-                    if (LM830dvh != LM830_dvhGuardado(LM830fila)) LM830_actualizarDVH(LM830fila, LM830dvh);
+                    if (LM830dvh != LM830dvhGuardado(LM830fila)) LM830_actualizarDVH(LM830fila, LM830dvh);
                 }
             }
 
@@ -351,7 +359,8 @@ namespace LM830BLL
                 List<LM830T> LM830filas = LM830Filas();
                 var LM830guardados = LM830_columnas.ToDictionary(LM830c => LM830c.Key, LM830c => LM830_dal.LM830ObtenerDVV(LM830Nombre, LM830c.Key) ?? "");
                 var LM830colsErroneas = LM830_columnas.Where(LM830c => LM830DVV(LM830filas, LM830c.Value) != LM830guardados[LM830c.Key]).ToList();
-                var LM830filasMal = LM830filas.Where(LM830f => LM830DVHCalculado(LM830f) != LM830_dvhGuardado(LM830f)).ToList();
+                Func<LM830T, string> LM830dvhGuardado = LM830LectorDVH();
+                var LM830filasMal = LM830filas.Where(LM830f => LM830DVHCalculado(LM830f) != LM830dvhGuardado(LM830f)).ToList();
 
                 bool LM830FilaInsertada(LM830T LM830fila) =>
                     LM830colsErroneas.Count > 0 &&

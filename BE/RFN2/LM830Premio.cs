@@ -15,7 +15,5 @@
         public int LM830PuntosRequeridos { get => LM830puntosRequeridos; set => LM830puntosRequeridos = value; }
         public int LM830Stock { get => LM830stock; set => LM830stock = value; }
         public decimal LM830ValorReferencia { get => LM830valorReferencia; set => LM830valorReferencia = value; }
-
-        public override string ToString() => LM830Nombre;
     }
 }

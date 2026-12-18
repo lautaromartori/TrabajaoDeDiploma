@@ -1,5 +1,4 @@
 ﻿using LM830BE.LM830RFN1;
-using LM830DAL.LM830BitacoraCambios;
 using Microsoft.Data.SqlClient;
 using LM830Servicios;
 using System;
@@ -38,7 +37,6 @@ namespace LM830DAL.LM830RFN1
             SqlTransaction LM830tx = LM830_sqlserver.BeginTransaction();
             try
             {
-                LM830ContextoSesion.LM830AplicarUsuario(LM830_sqlserver, LM830tx);
                 using (var LM830cmd = new SqlCommand(@"INSERT INTO Cliente (dni, nombre, apellido, email, telefono, fechaInscripcion, idNivel, DVH)
                                                   VALUES (@dni, @nombre, @apellido, @email, @telefono, @fecha, @idNivel, '');
                                                   SELECT CAST(SCOPE_IDENTITY() AS int);", LM830_sqlserver, LM830tx))
@@ -53,8 +51,8 @@ namespace LM830DAL.LM830RFN1
                     LM830c.LM830IdCliente = (int)LM830cmd.ExecuteScalar();
                 }
 
-                LM830c.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830c.LM830CadenaDVH());
-                LM830ActualizarDVH(LM830c.LM830IdCliente, LM830c.LM830DVH, LM830tx);
+                string LM830dvh_c = LM830DigitoVerificador.LM830CalcularDVH(LM830c.LM830CadenaDVH());
+                LM830ActualizarDVH(LM830c.LM830IdCliente, LM830dvh_c, LM830tx);
 
                 LM830tx.Commit();
             }
@@ -125,11 +123,10 @@ namespace LM830DAL.LM830RFN1
 
         internal static void LM830ActualizarNivel(LM830Cliente LM830c, SqlConnection LM830cn, SqlTransaction LM830tx)
         {
-            LM830ContextoSesion.LM830AplicarUsuario(LM830cn, LM830tx);
             using (var LM830cmd = new SqlCommand("UPDATE Cliente SET idNivel = @idNivel, DVH = @dvh WHERE idCliente = @id", LM830cn, LM830tx))
             {
                 LM830cmd.Parameters.AddWithValue("@idNivel", LM830c.LM830Nivel.LM830IdNivel);
-                LM830cmd.Parameters.AddWithValue("@dvh", LM830c.LM830DVH);
+                LM830cmd.Parameters.AddWithValue("@dvh", LM830DigitoVerificador.LM830CalcularDVH(LM830c.LM830CadenaDVH()));
                 LM830cmd.Parameters.AddWithValue("@id", LM830c.LM830IdCliente);
                 LM830cmd.ExecuteNonQuery();
             }
@@ -154,7 +151,6 @@ namespace LM830DAL.LM830RFN1
             LM830Email = LM830r.GetString(4),
             LM830Telefono = LM830r.GetString(5),
             LM830FechaInscripcion = LM830r.GetDateTime(6),
-            LM830DVH = LM830r.GetString(7),
             LM830Nivel = new LM830Nivel
             {
                 LM830IdNivel = LM830r.GetInt32(8),

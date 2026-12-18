@@ -33,6 +33,27 @@ namespace LM830DAL
             ;
         }
 
+        public Dictionary<string, string> LM830ObtenerDVH(string LM830tabla, string LM830columnaPK)
+        {
+            var LM830lista = new Dictionary<string, string>();
+            try
+            {
+                LM830_sqlcommand.Parameters.Clear();
+                LM830_sqlcommand.CommandText = $"SELECT [{LM830columnaPK}], DVH FROM [{LM830tabla}]";
+                LM830_sqlserver.Open();
+                using (var LM830r = LM830_sqlcommand.ExecuteReader())
+                {
+                    while (LM830r.Read())
+                        LM830lista[LM830r[0].ToString()!] = LM830r[1].ToString()!;
+                }
+                return LM830lista;
+            }
+            finally
+            {
+                LM830_sqlserver.Close();
+            }
+        }
+
         public void LM830ActualizarDVV(string LM830nomTabla, string LM830nomColumna, string LM830DVV)
         {
             try

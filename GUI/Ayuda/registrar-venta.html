@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Registrar venta (CU-N01-001)</title><link rel="stylesheet" href="estilo.css"></head>
+<body><h1>Registrar venta (CU-N01-001)</h1>
+<p class="quien">Vendedor.</p>
+
+<p>Registra la compra del cliente, calcula los puntos y se los acredita. Es el caso de uso principal: desde acá se inscribe al cliente si no lo está.</p>
+<ol><li>Pídale el DNI al cliente, escríbalo y presione <b>Buscar cliente</b>. Si no da DNI, deje el campo vacío: la venta se registra sin puntos.</li>
+<li>Si el cliente no está inscripto, el sistema pregunta si quiere inscribirlo y abre <a href="registrar-cliente.html">Registrar cliente</a>.</li>
+<li>Busque cada producto por nombre (alcanza con una parte), indique la cantidad y presione <b>Agregar</b>. Para sacar uno, selecciónelo y presione <b>Quitar ítem</b>.</li>
+<li>Controle el total y los puntos a acreditar y presione <b>Cerrar venta</b>. Confirme el pago.</li>
+<li>El sistema muestra el comprobante con los puntos acreditados, el saldo y el nivel, y ofrece generarlo en PDF.</li></ol>
+<div class="nota">Si el cliente sube de nivel, el sistema lo avisa al cerrar la venta.</div>
+<p style="margin-top:28px;color:#777;font-size:12px">Le Marchant – Programa de puntos y canjes. Presione F1 en cualquier pantalla para ver su ayuda. <a href="index.html">Volver al inicio</a></p>
+</body></html>

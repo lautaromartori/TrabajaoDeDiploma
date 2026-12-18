@@ -14,6 +14,7 @@ namespace LM830BLL.LM830RFN1
         private readonly LM830ClienteDAL LM830_clienteDAL = new LM830ClienteDAL();
         private readonly LM830NivelBLL LM830_nivelBLL = new LM830NivelBLL();
         private readonly LM830DigitoVerificadorBLL LM830_digitoVerificadorBLL = new LM830DigitoVerificadorBLL();
+        private readonly LM830BitacoraBLL LM830_bitacoraBLL = new LM830BitacoraBLL();
 
         public List<string> LM830ErroresValidacion { get; } = new List<string>();
 
@@ -30,6 +31,7 @@ namespace LM830BLL.LM830RFN1
 
             LM830_clienteDAL.LM830Insertar(LM830c);
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_Cliente();
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, "Registrar cliente DNI " + LM830c.LM830Dni, 1);
         }
 
         public bool LM830ValidarDatos(LM830Cliente LM830c)

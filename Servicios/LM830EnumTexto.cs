@@ -2,7 +2,6 @@
 
 namespace LM830Servicios
 {
-   
     public static class LM830EnumTexto
     {
         private const string LM830Prefijo = "LM830";

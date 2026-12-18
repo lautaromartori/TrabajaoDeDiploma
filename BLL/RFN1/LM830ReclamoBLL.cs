@@ -14,6 +14,7 @@ namespace LM830BLL.LM830RFN1
         private readonly LM830VentaBLL LM830_ventaBLL = new LM830VentaBLL();
         private readonly LM830NivelBLL LM830_nivelBLL = new LM830NivelBLL();
         private readonly LM830DigitoVerificadorBLL LM830_digitoVerificadorBLL = new LM830DigitoVerificadorBLL();
+        private readonly LM830BitacoraBLL LM830_bitacoraBLL = new LM830BitacoraBLL();
 
         public string LM830MensajeValidacion { get; private set; } = "";
 
@@ -67,6 +68,7 @@ namespace LM830BLL.LM830RFN1
 
             LM830_reclamoDAL.LM830Insertar(LM830r);
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_Reclamo();
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, "Registrar reclamo de la venta " + LM830r.LM830Venta.LM830NroComprobante, 1);
         }
 
         public List<LM830Reclamo> LM830ListarPendientes() => LM830_reclamoDAL.LM830ListarPendientes();
@@ -90,7 +92,6 @@ namespace LM830BLL.LM830RFN1
             {
                 LM830lote = LM830ArmarLote(LM830r);
                 LM830r.LM830Cliente.LM830Nivel = LM830_nivelBLL.LM830CalcularNivel(LM830r.LM830Cliente, LM830lote.LM830PuntosOriginales);
-                LM830r.LM830Cliente.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830r.LM830Cliente.LM830CadenaDVH());
             }
 
             LM830_reclamoDAL.LM830Resolver(LM830r, LM830lote);
@@ -101,6 +102,7 @@ namespace LM830BLL.LM830RFN1
                 LM830_digitoVerificadorBLL.LM830RecalcularDVV_LotePuntos();
                 LM830_digitoVerificadorBLL.LM830RecalcularDVV_Cliente();
             }
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, $"Resolver reclamo {LM830r.LM830IdReclamo}: {LM830r.LM830Estado.LM830ATexto()}", 1);
         }
 
         public LM830LotePuntos LM830ArmarLote(LM830Reclamo LM830r)

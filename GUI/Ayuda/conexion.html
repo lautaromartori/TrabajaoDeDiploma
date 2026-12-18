@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Primer inicio y conexión</title><link rel="stylesheet" href="estilo.css"></head>
+<body><h1>Primer inicio y conexión</h1>
+<p class="quien">Se muestra solo la primera vez que se abre el sistema en un equipo.</p>
+
+<p>Si el sistema fue instalado con el instalador, en el primer inicio se conecta solo a <b>SQL Server LocalDB</b> y crea la base
+<b>LeMarchant_DB</b> con los datos de prueba. No hace falta hacer nada.</p>
+<p>Si no puede hacerlo solo, aparece la pantalla de conexión:</p>
+<ol><li>Presione <b>Buscar</b> para listar los servidores SQL Server del equipo (también aparece <i>(localdb)\MSSQLLocalDB</i>).</li>
+<li>Elija el servidor o escriba su nombre y presione <b>Conectar</b>.</li>
+<li>Si el servidor no tiene la base, el sistema pregunta si quiere crearla con los datos de prueba. Responda <b>Sí</b>.</li></ol>
+<div class="nota">La conexión se guarda en <i>%AppData%\LeMarchant\conexion.cfg</i>. Para elegir otro servidor, borre ese archivo y vuelva a abrir el sistema.</div>
+<p style="margin-top:28px;color:#777;font-size:12px">Le Marchant – Programa de puntos y canjes. Presione F1 en cualquier pantalla para ver su ayuda. <a href="index.html">Volver al inicio</a></p>
+</body></html>

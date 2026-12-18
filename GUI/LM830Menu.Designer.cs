@@ -2,15 +2,8 @@
 {
     partial class LM830Menu
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer LM830components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool LM830disposing)
         {
             if (LM830disposing && (LM830components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager LM830resources = new System.ComponentModel.ComponentResourceManager(typeof(LM830Menu));
@@ -91,9 +80,6 @@
             this.LM830panelAdminSubmenu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.LM830pictureBox1)).BeginInit();
             this.SuspendLayout();
-            // 
-            // BarraTitulo
-            // 
             this.LM830BarraTitulo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830BarraTitulo.Controls.Add(this.LM830btnCerrar);
             this.LM830BarraTitulo.Controls.Add(this.LM830btnMaximizar);
@@ -106,9 +92,6 @@
             this.LM830BarraTitulo.MouseDown += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseDown);
             this.LM830BarraTitulo.MouseMove += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseMove);
             this.LM830BarraTitulo.MouseUp += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseUp);
-            // 
-            // btnCerrar
-            // 
             this.LM830btnCerrar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnCerrar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnCerrar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnCerrar.Image")));
@@ -119,9 +102,6 @@
             this.LM830btnCerrar.TabIndex = 2;
             this.LM830btnCerrar.TabStop = false;
             this.LM830btnCerrar.Click += new System.EventHandler(this.LM830btnCerrar_Click);
-            // 
-            // btnMaximizar
-            // 
             this.LM830btnMaximizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMaximizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMaximizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMaximizar.Image")));
@@ -132,9 +112,6 @@
             this.LM830btnMaximizar.TabIndex = 1;
             this.LM830btnMaximizar.TabStop = false;
             this.LM830btnMaximizar.Click += new System.EventHandler(this.LM830btnMaximizar_Click);
-            // 
-            // btnMinimizar
-            // 
             this.LM830btnMinimizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMinimizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMinimizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMinimizar.Image")));
@@ -145,9 +122,6 @@
             this.LM830btnMinimizar.TabIndex = 0;
             this.LM830btnMinimizar.TabStop = false;
             this.LM830btnMinimizar.Click += new System.EventHandler(this.LM830btnMinimizar_Click);
-            // 
-            // MenuVertical
-            // 
             this.LM830MenuVertical.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(94)))), ((int)(((byte)(32)))));
             this.LM830MenuVertical.Controls.Add(this.LM830panelUsuarioSubmenu);
             this.LM830MenuVertical.Controls.Add(this.LM830btnUsuario);
@@ -163,9 +137,6 @@
             this.LM830MenuVertical.Name = "LM830MenuVertical";
             this.LM830MenuVertical.Size = new System.Drawing.Size(200, 615);
             this.LM830MenuVertical.TabIndex = 1;
-            // 
-            // panelGestionSubmenu
-            // 
             this.LM830panelGestionSubmenu.Controls.Add(this.LM830btnGestionProductos);
             this.LM830panelGestionSubmenu.Controls.Add(this.LM830btnComprobantes);
             this.LM830panelGestionSubmenu.Controls.Add(this.LM830btnResolverReclamos);
@@ -180,9 +151,6 @@
             this.LM830panelGestionSubmenu.Size = new System.Drawing.Size(200, 245);
             this.LM830panelGestionSubmenu.TabIndex = 4;
             this.LM830panelGestionSubmenu.Visible = false;
-            // 
-            // btnRegistrarCliente
-            // 
             this.LM830btnRegistrarCliente.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnRegistrarCliente.FlatAppearance.BorderSize = 0;
             this.LM830btnRegistrarCliente.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -196,9 +164,6 @@
             this.LM830btnRegistrarCliente.Text = "Registrar cliente";
             this.LM830btnRegistrarCliente.UseVisualStyleBackColor = true;
             this.LM830btnRegistrarCliente.Click += new System.EventHandler(this.LM830btnRegistrarCliente_Click);
-            // 
-            // btnConsultarSaldo
-            // 
             this.LM830btnConsultarSaldo.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnConsultarSaldo.FlatAppearance.BorderSize = 0;
             this.LM830btnConsultarSaldo.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -212,9 +177,6 @@
             this.LM830btnConsultarSaldo.Text = "Consultar saldo";
             this.LM830btnConsultarSaldo.UseVisualStyleBackColor = true;
             this.LM830btnConsultarSaldo.Click += new System.EventHandler(this.LM830btnConsultarSaldo_Click);
-            // 
-            // btnRegistrarVenta
-            // 
             this.LM830btnRegistrarVenta.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnRegistrarVenta.FlatAppearance.BorderSize = 0;
             this.LM830btnRegistrarVenta.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -228,9 +190,6 @@
             this.LM830btnRegistrarVenta.Text = "Registrar venta";
             this.LM830btnRegistrarVenta.UseVisualStyleBackColor = true;
             this.LM830btnRegistrarVenta.Click += new System.EventHandler(this.LM830btnRegistrarVenta_Click);
-            // 
-            // btnRegistrarReclamo
-            // 
             this.LM830btnRegistrarReclamo.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnRegistrarReclamo.FlatAppearance.BorderSize = 0;
             this.LM830btnRegistrarReclamo.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -244,9 +203,6 @@
             this.LM830btnRegistrarReclamo.Text = "Registrar reclamo";
             this.LM830btnRegistrarReclamo.UseVisualStyleBackColor = true;
             this.LM830btnRegistrarReclamo.Click += new System.EventHandler(this.LM830btnRegistrarReclamo_Click);
-            // 
-            // btnResolverReclamos
-            // 
             this.LM830btnResolverReclamos.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnResolverReclamos.FlatAppearance.BorderSize = 0;
             this.LM830btnResolverReclamos.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -260,9 +216,6 @@
             this.LM830btnResolverReclamos.Text = "Resolver reclamos";
             this.LM830btnResolverReclamos.UseVisualStyleBackColor = true;
             this.LM830btnResolverReclamos.Click += new System.EventHandler(this.LM830btnResolverReclamos_Click);
-            // 
-            // btnComprobantes
-            // 
             this.LM830btnComprobantes.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnComprobantes.FlatAppearance.BorderSize = 0;
             this.LM830btnComprobantes.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -276,9 +229,6 @@
             this.LM830btnComprobantes.Text = "Comprobantes";
             this.LM830btnComprobantes.UseVisualStyleBackColor = true;
             this.LM830btnComprobantes.Click += new System.EventHandler(this.LM830btnComprobantes_Click);
-            // 
-            // btnComprobantes
-            // 
             this.LM830btnGestionProductos.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnGestionProductos.FlatAppearance.BorderSize = 0;
             this.LM830btnGestionProductos.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -292,9 +242,6 @@
             this.LM830btnGestionProductos.Text = "Productos";
             this.LM830btnGestionProductos.UseVisualStyleBackColor = true;
             this.LM830btnGestionProductos.Click += new System.EventHandler(this.LM830btnGestionProductos_Click);
-            // 
-            // btnPremios
-            // 
             this.LM830btnPremios.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnPremios.FlatAppearance.BorderSize = 0;
             this.LM830btnPremios.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -308,9 +255,6 @@
             this.LM830btnPremios.Text = "Premios y canjes";
             this.LM830btnPremios.UseVisualStyleBackColor = true;
             this.LM830btnPremios.Click += new System.EventHandler(this.LM830btnPremios_Click);
-            // 
-            // panelPremiosSubmenu
-            // 
             this.LM830panelPremiosSubmenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(110)))), ((int)(((byte)(42)))));
             this.LM830panelPremiosSubmenu.Controls.Add(this.LM830btnGestionPremios);
             this.LM830panelPremiosSubmenu.Controls.Add(this.LM830btnAnularCanje);
@@ -323,9 +267,6 @@
             this.LM830panelPremiosSubmenu.Size = new System.Drawing.Size(200, 175);
             this.LM830panelPremiosSubmenu.TabIndex = 6;
             this.LM830panelPremiosSubmenu.Visible = false;
-            // 
-            // btnPremiosCanjeables
-            // 
             this.LM830btnPremiosCanjeables.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnPremiosCanjeables.FlatAppearance.BorderSize = 0;
             this.LM830btnPremiosCanjeables.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -339,9 +280,6 @@
             this.LM830btnPremiosCanjeables.Text = "Premios canjeables";
             this.LM830btnPremiosCanjeables.UseVisualStyleBackColor = true;
             this.LM830btnPremiosCanjeables.Click += new System.EventHandler(this.LM830btnPremiosCanjeables_Click);
-            // 
-            // btnAutorizarCanjes
-            // 
             this.LM830btnAutorizarCanjes.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnAutorizarCanjes.FlatAppearance.BorderSize = 0;
             this.LM830btnAutorizarCanjes.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -355,9 +293,6 @@
             this.LM830btnAutorizarCanjes.Text = "Autorizar canjes";
             this.LM830btnAutorizarCanjes.UseVisualStyleBackColor = true;
             this.LM830btnAutorizarCanjes.Click += new System.EventHandler(this.LM830btnAutorizarCanjes_Click);
-            // 
-            // btnEntregarPremio
-            // 
             this.LM830btnEntregarPremio.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnEntregarPremio.FlatAppearance.BorderSize = 0;
             this.LM830btnEntregarPremio.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -371,9 +306,6 @@
             this.LM830btnEntregarPremio.Text = "Entregar premio";
             this.LM830btnEntregarPremio.UseVisualStyleBackColor = true;
             this.LM830btnEntregarPremio.Click += new System.EventHandler(this.LM830btnEntregarPremio_Click);
-            // 
-            // btnAnularCanje
-            // 
             this.LM830btnAnularCanje.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnAnularCanje.FlatAppearance.BorderSize = 0;
             this.LM830btnAnularCanje.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -387,9 +319,6 @@
             this.LM830btnAnularCanje.Text = "Anular canje";
             this.LM830btnAnularCanje.UseVisualStyleBackColor = true;
             this.LM830btnAnularCanje.Click += new System.EventHandler(this.LM830btnAnularCanje_Click);
-            // 
-            // btnAnularCanje
-            // 
             this.LM830btnGestionPremios.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnGestionPremios.FlatAppearance.BorderSize = 0;
             this.LM830btnGestionPremios.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -403,9 +332,6 @@
             this.LM830btnGestionPremios.Text = "Administrar premios";
             this.LM830btnGestionPremios.UseVisualStyleBackColor = true;
             this.LM830btnGestionPremios.Click += new System.EventHandler(this.LM830btnGestionPremios_Click);
-            // 
-            // panelUsuarioSubmenu
-            // 
             this.LM830panelUsuarioSubmenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(110)))), ((int)(((byte)(42)))));
             this.LM830panelUsuarioSubmenu.Controls.Add(this.LM830panel10);
             this.LM830panelUsuarioSubmenu.Controls.Add(this.LM830btnCambiarIdioma);
@@ -421,17 +347,11 @@
             this.LM830panelUsuarioSubmenu.Size = new System.Drawing.Size(200, 152);
             this.LM830panelUsuarioSubmenu.TabIndex = 5;
             this.LM830panelUsuarioSubmenu.Visible = false;
-            // 
-            // panel10
-            // 
             this.LM830panel10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel10.Location = new System.Drawing.Point(12, 105);
             this.LM830panel10.Name = "LM830panel10";
             this.LM830panel10.Size = new System.Drawing.Size(5, 35);
             this.LM830panel10.TabIndex = 9;
-            // 
-            // btnCambiarIdioma
-            // 
             this.LM830btnCambiarIdioma.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnCambiarIdioma.FlatAppearance.BorderSize = 0;
             this.LM830btnCambiarIdioma.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -446,33 +366,21 @@
             this.LM830btnCambiarIdioma.Text = "Cambiar idioma";
             this.LM830btnCambiarIdioma.UseVisualStyleBackColor = true;
             this.LM830btnCambiarIdioma.Click += new System.EventHandler(this.LM830btnCambiarIdioma_Click);
-            // 
-            // panel3
-            // 
             this.LM830panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel3.Location = new System.Drawing.Point(12, 0);
             this.LM830panel3.Name = "LM830panel3";
             this.LM830panel3.Size = new System.Drawing.Size(5, 35);
             this.LM830panel3.TabIndex = 7;
-            // 
-            // panel2
-            // 
             this.LM830panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel2.Location = new System.Drawing.Point(12, 70);
             this.LM830panel2.Name = "LM830panel2";
             this.LM830panel2.Size = new System.Drawing.Size(5, 35);
             this.LM830panel2.TabIndex = 7;
-            // 
-            // panel1
-            // 
             this.LM830panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel1.Location = new System.Drawing.Point(12, 35);
             this.LM830panel1.Name = "LM830panel1";
             this.LM830panel1.Size = new System.Drawing.Size(5, 35);
             this.LM830panel1.TabIndex = 6;
-            // 
-            // btnLogout
-            // 
             this.LM830btnLogout.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnLogout.FlatAppearance.BorderSize = 0;
             this.LM830btnLogout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -486,9 +394,6 @@
             this.LM830btnLogout.Text = "Logout";
             this.LM830btnLogout.UseVisualStyleBackColor = true;
             this.LM830btnLogout.Click += new System.EventHandler(this.LM830btnLogout_Click);
-            // 
-            // btnCambiarClave
-            // 
             this.LM830btnCambiarClave.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnCambiarClave.FlatAppearance.BorderSize = 0;
             this.LM830btnCambiarClave.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -502,9 +407,6 @@
             this.LM830btnCambiarClave.Text = "Cambiar clave";
             this.LM830btnCambiarClave.UseVisualStyleBackColor = true;
             this.LM830btnCambiarClave.Click += new System.EventHandler(this.LM830btnCambiarClave_Click);
-            // 
-            // btnReLogin
-            // 
             this.LM830btnReLogin.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnReLogin.FlatAppearance.BorderSize = 0;
             this.LM830btnReLogin.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -518,9 +420,6 @@
             this.LM830btnReLogin.Text = "Re_Login";
             this.LM830btnReLogin.UseVisualStyleBackColor = true;
             this.LM830btnReLogin.Click += new System.EventHandler(this.LM830btnReLogin_Click);
-            // 
-            // btnUsuario
-            // 
             this.LM830btnUsuario.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnUsuario.FlatAppearance.BorderSize = 0;
             this.LM830btnUsuario.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -534,9 +433,6 @@
             this.LM830btnUsuario.Text = "Usuario";
             this.LM830btnUsuario.UseVisualStyleBackColor = true;
             this.LM830btnUsuario.Click += new System.EventHandler(this.LM830btnUsuario_Click_1);
-            // 
-            // btnGestion
-            // 
             this.LM830btnGestion.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnGestion.FlatAppearance.BorderSize = 0;
             this.LM830btnGestion.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -550,9 +446,6 @@
             this.LM830btnGestion.Text = "Clientes y puntos";
             this.LM830btnGestion.UseVisualStyleBackColor = true;
             this.LM830btnGestion.Click += new System.EventHandler(this.LM830btnGestion_Click);
-            // 
-            // panelAdminSubmenu
-            // 
             this.LM830panelAdminSubmenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(110)))), ((int)(((byte)(42)))));
             this.LM830panelAdminSubmenu.Controls.Add(this.LM830panel9);
             this.LM830panelAdminSubmenu.Controls.Add(this.LM830panel8);
@@ -573,57 +466,36 @@
             this.LM830panelAdminSubmenu.Size = new System.Drawing.Size(200, 253);
             this.LM830panelAdminSubmenu.TabIndex = 2;
             this.LM830panelAdminSubmenu.Visible = false;
-            // 
-            // panel9
-            // 
             this.LM830panel9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel9.Location = new System.Drawing.Point(12, 70);
             this.LM830panel9.Name = "LM830panel9";
             this.LM830panel9.Size = new System.Drawing.Size(5, 35);
             this.LM830panel9.TabIndex = 7;
-            // 
-            // panel8
-            // 
             this.LM830panel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel8.Location = new System.Drawing.Point(12, 105);
             this.LM830panel8.Name = "LM830panel8";
             this.LM830panel8.Size = new System.Drawing.Size(5, 35);
             this.LM830panel8.TabIndex = 7;
-            // 
-            // panel7
-            // 
             this.LM830panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel7.Location = new System.Drawing.Point(12, 140);
             this.LM830panel7.Name = "LM830panel7";
             this.LM830panel7.Size = new System.Drawing.Size(5, 35);
             this.LM830panel7.TabIndex = 7;
-            // 
-            // panel6
-            // 
             this.LM830panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel6.Location = new System.Drawing.Point(12, 175);
             this.LM830panel6.Name = "LM830panel6";
             this.LM830panel6.Size = new System.Drawing.Size(5, 35);
             this.LM830panel6.TabIndex = 7;
-            // 
-            // panel5
-            // 
             this.LM830panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel5.Location = new System.Drawing.Point(12, 35);
             this.LM830panel5.Name = "LM830panel5";
             this.LM830panel5.Size = new System.Drawing.Size(5, 35);
             this.LM830panel5.TabIndex = 7;
-            // 
-            // panel4
-            // 
             this.LM830panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
             this.LM830panel4.Location = new System.Drawing.Point(12, 0);
             this.LM830panel4.Name = "LM830panel4";
             this.LM830panel4.Size = new System.Drawing.Size(5, 35);
             this.LM830panel4.TabIndex = 7;
-            // 
-            // btnDigitoVerificador
-            // 
             this.LM830btnDigitoVerificador.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnDigitoVerificador.FlatAppearance.BorderSize = 0;
             this.LM830btnDigitoVerificador.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -637,9 +509,6 @@
             this.LM830btnDigitoVerificador.Text = "Dig. Ver.";
             this.LM830btnDigitoVerificador.UseVisualStyleBackColor = true;
             this.LM830btnDigitoVerificador.Click += new System.EventHandler(this.LM830btnDigitoVerificador_Click);
-            // 
-            // btnBitacoraCambios
-            // 
             this.LM830btnBitacoraCambios.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnBitacoraCambios.FlatAppearance.BorderSize = 0;
             this.LM830btnBitacoraCambios.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -653,9 +522,6 @@
             this.LM830btnBitacoraCambios.Text = "Bitacora de cambios";
             this.LM830btnBitacoraCambios.UseVisualStyleBackColor = true;
             this.LM830btnBitacoraCambios.Click += new System.EventHandler(this.LM830btnBitacoraCambios_Click);
-            // 
-            // btnBitacora
-            // 
             this.LM830btnBitacora.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnBitacora.FlatAppearance.BorderSize = 0;
             this.LM830btnBitacora.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -669,9 +535,6 @@
             this.LM830btnBitacora.Text = "Bitacora";
             this.LM830btnBitacora.UseVisualStyleBackColor = true;
             this.LM830btnBitacora.Click += new System.EventHandler(this.LM830btnBitacora_Click);
-            // 
-            // btnRestore
-            // 
             this.LM830btnRestore.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnRestore.FlatAppearance.BorderSize = 0;
             this.LM830btnRestore.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -685,9 +548,6 @@
             this.LM830btnRestore.Text = "Restore";
             this.LM830btnRestore.UseVisualStyleBackColor = true;
             this.LM830btnRestore.Click += new System.EventHandler(this.LM830btnRestore_Click);
-            // 
-            // btnBackUp
-            // 
             this.LM830btnBackUp.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnBackUp.FlatAppearance.BorderSize = 0;
             this.LM830btnBackUp.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -701,9 +561,6 @@
             this.LM830btnBackUp.Text = "Backup";
             this.LM830btnBackUp.UseVisualStyleBackColor = true;
             this.LM830btnBackUp.Click += new System.EventHandler(this.LM830btnBackUp_Click);
-            // 
-            // btnPerfiles
-            // 
             this.LM830btnPerfiles.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnPerfiles.FlatAppearance.BorderSize = 0;
             this.LM830btnPerfiles.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -717,9 +574,6 @@
             this.LM830btnPerfiles.Text = "Perfiles";
             this.LM830btnPerfiles.UseVisualStyleBackColor = true;
             this.LM830btnPerfiles.Click += new System.EventHandler(this.LM830btnPerfiles_Click);
-            // 
-            // btnUsuarios
-            // 
             this.LM830btnUsuarios.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnUsuarios.FlatAppearance.BorderSize = 0;
             this.LM830btnUsuarios.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(67)))), ((int)(((byte)(160)))), ((int)(((byte)(71)))));
@@ -733,9 +587,6 @@
             this.LM830btnUsuarios.Text = "Usuarios";
             this.LM830btnUsuarios.UseVisualStyleBackColor = true;
             this.LM830btnUsuarios.Click += new System.EventHandler(this.LM830btnUsuarios_Click);
-            // 
-            // btnAdmin
-            // 
             this.LM830btnAdmin.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830btnAdmin.FlatAppearance.BorderSize = 0;
             this.LM830btnAdmin.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -749,9 +600,6 @@
             this.LM830btnAdmin.Text = "Admin";
             this.LM830btnAdmin.UseVisualStyleBackColor = true;
             this.LM830btnAdmin.Click += new System.EventHandler(this.LM830btnAdmin_Click_1);
-            // 
-            // pictureBox1
-            // 
             this.LM830pictureBox1.Dock = System.Windows.Forms.DockStyle.Top;
             this.LM830pictureBox1.Image = ((System.Drawing.Image)(LM830resources.GetObject("pictureBox1.Image")));
             this.LM830pictureBox1.Location = new System.Drawing.Point(0, 0);
@@ -760,9 +608,6 @@
             this.LM830pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
             this.LM830pictureBox1.TabIndex = 0;
             this.LM830pictureBox1.TabStop = false;
-            // 
-            // panelContenedor
-            // 
             this.LM830panelContenedor.BackColor = System.Drawing.Color.White;
             this.LM830panelContenedor.Controls.Add(this.LM830pictureBoxLogo);
             this.LM830panelContenedor.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -771,9 +616,6 @@
             this.LM830panelContenedor.Size = new System.Drawing.Size(837, 615);
             this.LM830panelContenedor.TabIndex = 2;
             this.LM830panelContenedor.Paint += new System.Windows.Forms.PaintEventHandler(this.LM830panelContenedor_Paint);
-            // 
-            // pictureBoxLogo
-            // 
             this.LM830pictureBoxLogo.BackColor = System.Drawing.Color.White;
             this.LM830pictureBoxLogo.Dock = System.Windows.Forms.DockStyle.Fill;
             this.LM830pictureBoxLogo.Image = global::LM830GUI.Properties.Resources.LeMarchant;
@@ -784,9 +626,6 @@
             this.LM830pictureBoxLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.LM830pictureBoxLogo.TabIndex = 0;
             this.LM830pictureBoxLogo.TabStop = false;
-            // 
-            // Menu
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));

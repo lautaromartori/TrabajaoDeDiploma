@@ -2,15 +2,8 @@
 {
     partial class LM830CambiarIdioma
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer LM830components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool LM830disposing)
         {
             if (LM830disposing && (LM830components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager LM830resources = new System.ComponentModel.ComponentResourceManager(typeof(LM830CambiarIdioma));
@@ -46,18 +35,12 @@
             this.LM830panel2.SuspendLayout();
             this.LM830panel3.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // cbIdiomas
-            // 
             this.LM830cbIdiomas.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830cbIdiomas.FormattingEnabled = true;
             this.LM830cbIdiomas.Location = new System.Drawing.Point(52, 69);
             this.LM830cbIdiomas.Name = "LM830cbIdiomas";
             this.LM830cbIdiomas.Size = new System.Drawing.Size(200, 32);
             this.LM830cbIdiomas.TabIndex = 1;
-            // 
-            // btnCambiarCI
-            // 
             this.LM830btnCambiarCI.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.LM830btnCambiarCI.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.LM830btnCambiarCI.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -68,9 +51,6 @@
             this.LM830btnCambiarCI.Text = "Cambiar";
             this.LM830btnCambiarCI.UseVisualStyleBackColor = true;
             this.LM830btnCambiarCI.Click += new System.EventHandler(this.LM830btnCambiar_Click);
-            // 
-            // button1
-            // 
             this.LM830button1.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.LM830button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.LM830button1.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -81,9 +61,6 @@
             this.LM830button1.Text = "Salir";
             this.LM830button1.UseVisualStyleBackColor = true;
             this.LM830button1.Click += new System.EventHandler(this.LM830button1_Click);
-            // 
-            // panel1
-            // 
             this.LM830panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel1.Controls.Add(this.LM830btnCerrar);
             this.LM830panel1.Controls.Add(this.LM830btnMaximizar);
@@ -96,9 +73,6 @@
             this.LM830panel1.MouseDown += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseDown);
             this.LM830panel1.MouseMove += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseMove);
             this.LM830panel1.MouseUp += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseUp);
-            // 
-            // btnCerrar
-            // 
             this.LM830btnCerrar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnCerrar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnCerrar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnCerrar.Image")));
@@ -108,9 +82,6 @@
             this.LM830btnCerrar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.LM830btnCerrar.TabIndex = 8;
             this.LM830btnCerrar.TabStop = false;
-            // 
-            // btnMaximizar
-            // 
             this.LM830btnMaximizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMaximizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMaximizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMaximizar.Image")));
@@ -120,9 +91,6 @@
             this.LM830btnMaximizar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.LM830btnMaximizar.TabIndex = 7;
             this.LM830btnMaximizar.TabStop = false;
-            // 
-            // btnMinimizar
-            // 
             this.LM830btnMinimizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMinimizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMinimizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMinimizar.Image")));
@@ -132,9 +100,6 @@
             this.LM830btnMinimizar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.LM830btnMinimizar.TabIndex = 6;
             this.LM830btnMinimizar.TabStop = false;
-            // 
-            // panel2
-            // 
             this.LM830panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel2.Controls.Add(this.LM830panel3);
             this.LM830panel2.Controls.Add(this.LM830button1);
@@ -144,18 +109,12 @@
             this.LM830panel2.Name = "LM830panel2";
             this.LM830panel2.Size = new System.Drawing.Size(306, 286);
             this.LM830panel2.TabIndex = 34;
-            // 
-            // panel3
-            // 
             this.LM830panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel3.Controls.Add(this.LM830lblCambiarIdioma);
             this.LM830panel3.Location = new System.Drawing.Point(0, 0);
             this.LM830panel3.Name = "LM830panel3";
             this.LM830panel3.Size = new System.Drawing.Size(306, 49);
             this.LM830panel3.TabIndex = 4;
-            // 
-            // lblCambiarIdioma
-            // 
             this.LM830lblCambiarIdioma.AutoSize = true;
             this.LM830lblCambiarIdioma.Font = new System.Drawing.Font("Microsoft Sans Serif", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblCambiarIdioma.ForeColor = System.Drawing.SystemColors.Control;
@@ -165,9 +124,6 @@
             this.LM830lblCambiarIdioma.TabIndex = 22;
             this.LM830lblCambiarIdioma.Text = "Cambiar Idioma";
             this.LM830lblCambiarIdioma.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            // 
-            // CambiarIdioma
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(94)))), ((int)(((byte)(32)))));

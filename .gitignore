@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Instalador: redistribuible de SQL LocalDB y salida compilada
+Instalador/Redist/
+Instalador/Salida/

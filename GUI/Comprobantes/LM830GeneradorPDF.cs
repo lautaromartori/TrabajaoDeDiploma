@@ -57,7 +57,7 @@ namespace LM830GUI.LM830Comprobantes
                 PdfPTable LM830datos = LM830TablaDatos();
                 LM830Dato(LM830datos, "Fecha", LM830c.LM830Fecha.ToString("dd/MM/yyyy HH:mm", LM830Cultura));
                 LM830Dato(LM830datos, "Vendedor", LM830c.LM830Vendedor);
-                if (LM830c.LM830TieneCliente())
+                if (LM830c.LM830DniCliente.Length > 0)
                 {
                     LM830Dato(LM830datos, "Cliente", $"{LM830c.LM830Cliente} (DNI {LM830c.LM830DniCliente})");
                     LM830Dato(LM830datos, "Nivel", LM830c.LM830Nivel);
@@ -88,7 +88,7 @@ namespace LM830GUI.LM830Comprobantes
 
                 PdfPTable LM830totales = LM830TablaTotales();
                 LM830Total(LM830totales, "Total", "$ " + LM830c.LM830Total.ToString("N2", LM830Cultura), true);
-                if (LM830c.LM830TieneCliente())
+                if (LM830c.LM830DniCliente.Length > 0)
                 {
                     LM830Total(LM830totales, "Puntos acreditados", LM830c.LM830PuntosAcreditados.ToString("N0", LM830Cultura) + " pts", false);
                     LM830Total(LM830totales, "Saldo vigente", LM830c.LM830SaldoVigente.ToString("N0", LM830Cultura) + " pts", false);

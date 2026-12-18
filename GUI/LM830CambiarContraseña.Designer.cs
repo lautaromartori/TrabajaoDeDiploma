@@ -2,15 +2,8 @@
 {
     partial class LM830CambiarContraseña
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer LM830components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool LM830disposing)
         {
             if (LM830disposing && (LM830components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager LM830resources = new System.ComponentModel.ComponentResourceManager(typeof(LM830CambiarContraseña));
@@ -48,9 +37,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.LM830pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.LM830pbMostrarClave)).BeginInit();
             this.SuspendLayout();
-            // 
-            // panel1
-            // 
             this.LM830panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel1.Controls.Add(this.LM830btnCerrar);
             this.LM830panel1.Controls.Add(this.LM830btnMinimizar);
@@ -59,9 +45,6 @@
             this.LM830panel1.Name = "LM830panel1";
             this.LM830panel1.Size = new System.Drawing.Size(346, 43);
             this.LM830panel1.TabIndex = 7;
-            // 
-            // btnCerrar
-            // 
             this.LM830btnCerrar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnCerrar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnCerrar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnCerrar.Image")));
@@ -72,9 +55,6 @@
             this.LM830btnCerrar.TabIndex = 5;
             this.LM830btnCerrar.TabStop = false;
             this.LM830btnCerrar.Click += new System.EventHandler(this.LM830btnCerrar_Click);
-            // 
-            // btnMinimizar
-            // 
             this.LM830btnMinimizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMinimizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMinimizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMinimizar.Image")));
@@ -85,9 +65,6 @@
             this.LM830btnMinimizar.TabIndex = 3;
             this.LM830btnMinimizar.TabStop = false;
             this.LM830btnMinimizar.Click += new System.EventHandler(this.LM830btnMinimizar_Click);
-            // 
-            // pictureBox1
-            // 
             this.LM830pictureBox1.Image = ((System.Drawing.Image)(LM830resources.GetObject("pictureBox1.Image")));
             this.LM830pictureBox1.Location = new System.Drawing.Point(0, 42);
             this.LM830pictureBox1.Name = "LM830pictureBox1";
@@ -95,9 +72,6 @@
             this.LM830pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.LM830pictureBox1.TabIndex = 8;
             this.LM830pictureBox1.TabStop = false;
-            // 
-            // txtContraseña
-            // 
             this.LM830txtContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830txtContraseña.Location = new System.Drawing.Point(65, 246);
             this.LM830txtContraseña.Multiline = true;
@@ -106,9 +80,6 @@
             this.LM830txtContraseña.Size = new System.Drawing.Size(219, 40);
             this.LM830txtContraseña.TabIndex = 12;
             this.LM830txtContraseña.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.LM830txtContraseña_KeyPress);
-            // 
-            // txtUsuario
-            // 
             this.LM830txtUsuario.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830txtUsuario.Location = new System.Drawing.Point(62, 167);
             this.LM830txtUsuario.Multiline = true;
@@ -116,9 +87,6 @@
             this.LM830txtUsuario.Size = new System.Drawing.Size(219, 40);
             this.LM830txtUsuario.TabIndex = 11;
             this.LM830txtUsuario.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.LM830txtUsuario_KeyPress);
-            // 
-            // lblContraseñaActual
-            // 
             this.LM830lblContraseñaActual.AutoSize = true;
             this.LM830lblContraseñaActual.Font = new System.Drawing.Font("Century Gothic", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblContraseñaActual.ForeColor = System.Drawing.Color.White;
@@ -127,9 +95,6 @@
             this.LM830lblContraseñaActual.Size = new System.Drawing.Size(208, 24);
             this.LM830lblContraseñaActual.TabIndex = 10;
             this.LM830lblContraseñaActual.Text = "Contraseña actual:";
-            // 
-            // lblUsuarioFCC
-            // 
             this.LM830lblUsuarioFCC.AutoSize = true;
             this.LM830lblUsuarioFCC.Font = new System.Drawing.Font("Century Gothic", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblUsuarioFCC.ForeColor = System.Drawing.Color.White;
@@ -138,9 +103,6 @@
             this.LM830lblUsuarioFCC.Size = new System.Drawing.Size(86, 24);
             this.LM830lblUsuarioFCC.TabIndex = 9;
             this.LM830lblUsuarioFCC.Text = "Usuario:";
-            // 
-            // txtNuevaContraseña
-            // 
             this.LM830txtNuevaContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830txtNuevaContraseña.Location = new System.Drawing.Point(62, 327);
             this.LM830txtNuevaContraseña.Multiline = true;
@@ -149,9 +111,6 @@
             this.LM830txtNuevaContraseña.Size = new System.Drawing.Size(219, 40);
             this.LM830txtNuevaContraseña.TabIndex = 14;
             this.LM830txtNuevaContraseña.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.LM830txtNuevaContraseña_KeyPress);
-            // 
-            // lblContraseñaFCC
-            // 
             this.LM830lblContraseñaFCC.AutoSize = true;
             this.LM830lblContraseñaFCC.Font = new System.Drawing.Font("Century Gothic", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblContraseñaFCC.ForeColor = System.Drawing.Color.White;
@@ -160,9 +119,6 @@
             this.LM830lblContraseñaFCC.Size = new System.Drawing.Size(135, 24);
             this.LM830lblContraseñaFCC.TabIndex = 13;
             this.LM830lblContraseñaFCC.Text = "Contraseña:";
-            // 
-            // btnGuardarContra
-            // 
             this.LM830btnGuardarContra.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830btnGuardarContra.FlatAppearance.BorderSize = 0;
             this.LM830btnGuardarContra.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(94)))), ((int)(((byte)(32)))));
@@ -176,9 +132,6 @@
             this.LM830btnGuardarContra.Text = "Guardar Contraseña";
             this.LM830btnGuardarContra.UseVisualStyleBackColor = false;
             this.LM830btnGuardarContra.Click += new System.EventHandler(this.LM830btnGuardarContra_Click);
-            // 
-            // pbMostrarClave
-            // 
             this.LM830pbMostrarClave.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830pbMostrarClave.Image = global::LM830GUI.Properties.Resources.OjoAbierto;
             this.LM830pbMostrarClave.Location = new System.Drawing.Point(290, 246);
@@ -188,9 +141,6 @@
             this.LM830pbMostrarClave.TabIndex = 17;
             this.LM830pbMostrarClave.TabStop = false;
             this.LM830pbMostrarClave.Click += new System.EventHandler(this.LM830pbMostrarClave_Click);
-            // 
-            // linkVolver
-            // 
             this.LM830linkVolver.AutoSize = true;
             this.LM830linkVolver.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830linkVolver.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(165)))), ((int)(((byte)(214)))), ((int)(((byte)(167)))));
@@ -201,9 +151,6 @@
             this.LM830linkVolver.TabStop = true;
             this.LM830linkVolver.Text = "Volver";
             this.LM830linkVolver.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.LM830linkVolver_LinkClicked);
-            // 
-            // CambiarContraseña
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(94)))), ((int)(((byte)(32)))));

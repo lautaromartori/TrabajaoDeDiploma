@@ -1,5 +1,6 @@
 ﻿#nullable enable
 using LM830BE.LM830RFN1;
+using LM830BLL;
 using LM830BLL.LM830RFN1;
 using LM830Servicios;
 using System;
@@ -20,6 +21,7 @@ namespace LM830GUI.LM830RFN1
 
         private readonly LM830ClienteBLL LM830_clienteBLL = new LM830ClienteBLL();
         private readonly LM830LoteBLL LM830_loteBLL = new LM830LoteBLL();
+        private readonly LM830BitacoraBLL LM830_bitacoraBLL = new LM830BitacoraBLL();
 
         public LM830frmSaldo()
         {
@@ -54,6 +56,7 @@ namespace LM830GUI.LM830RFN1
                 }
 
                 int LM830saldo = LM830_loteBLL.LM830ConsultarSaldo(LM830cliente, out List<LM830LotePuntos> LM830lotes);
+                LM830_bitacoraBLL.LM830RegistrarEvento("Clientes", "Consultar saldo DNI " + LM830cliente.LM830Dni, 1);
 
                 LM830lblClienteDatos.Text = $"{LM830cliente.LM830NombreCompleto}   DNI {LM830cliente.LM830Dni}   {LM830cliente.LM830Email}";
                 LM830lblNivel.Text = LM830cliente.LM830Nivel.LM830Nombre;

@@ -86,10 +86,10 @@ namespace LM830GUI.LM830RFN1
 
             LM830lblNroDatos.Text = $"{LM830c.LM830Comercio} - {LM830T("RFN1_Comprobante")} {LM830c.LM830NroComprobante}";
             LM830lblFechaDatos.Text = $"{LM830T("CMP_Fecha")}: {LM830c.LM830Fecha:dd/MM/yyyy HH:mm} - {LM830T("CMP_Vendedor")}: {LM830c.LM830Vendedor}";
-            LM830lblClienteDatos.Text = LM830c.LM830TieneCliente()
+            LM830lblClienteDatos.Text = LM830c.LM830DniCliente.Length > 0
                 ? $"{LM830T("RFN1_Cliente")}: {LM830c.LM830Cliente} (DNI {LM830c.LM830DniCliente}) - {LM830T("RFN1_Nivel")} {LM830c.LM830Nivel}"
                 : LM830T("RFN1_VentaSinCliente");
-            LM830lblTotalesDatos.Text = LM830c.LM830TieneCliente()
+            LM830lblTotalesDatos.Text = LM830c.LM830DniCliente.Length > 0
                 ? $"{LM830T("RFN1_Total")}: $ {LM830c.LM830Total:N2} - {LM830T("RFN1_PuntosAcreditados")}: {LM830c.LM830PuntosAcreditados:N0} - {LM830T("RFN1_SaldoVigente")}: {LM830c.LM830SaldoVigente:N0}"
                 : $"{LM830T("RFN1_Total")}: $ {LM830c.LM830Total:N2}";
             LM830lblOrigen.Text = LM830_archivoOrigen == null

@@ -46,11 +46,11 @@ namespace LM830DAL.LM830RFN2
                 }
 
                 LM830k.LM830NroCanje = "C-" + LM830k.LM830IdCanje.ToString("D8");
-                LM830k.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830k.LM830CadenaDVH());
+                string LM830dvh_k = LM830DigitoVerificador.LM830CalcularDVH(LM830k.LM830CadenaDVH());
                 using (var LM830cmd = new SqlCommand("UPDATE Canje SET nroCanje = @nro, DVH = @dvh WHERE idCanje = @id", LM830_sqlserver, LM830tx))
                 {
                     LM830cmd.Parameters.AddWithValue("@nro", LM830k.LM830NroCanje);
-                    LM830cmd.Parameters.AddWithValue("@dvh", LM830k.LM830DVH);
+                    LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_k);
                     LM830cmd.Parameters.AddWithValue("@id", LM830k.LM830IdCanje);
                     LM830cmd.ExecuteNonQuery();
                 }
@@ -155,7 +155,6 @@ namespace LM830DAL.LM830RFN2
                             LM830IdDetalleCanje = LM830r.GetInt32(0),
                             LM830IdCanje = LM830r.GetInt32(1),
                             LM830PuntosDescontados = LM830r.GetInt32(2),
-                            LM830DVH = LM830r.GetString(3),
                             LM830Lote = new LM830LotePuntos
                             {
                                 LM830IdLote = LM830r.GetInt32(4),
@@ -167,7 +166,6 @@ namespace LM830DAL.LM830RFN2
                                 LM830FechaAcreditacion = LM830r.GetDateTime(10),
                                 LM830FechaVencimiento = LM830r.GetDateTime(11),
                                 LM830Origen = LM830EnumTexto.LM830DesdeTexto<LM830OrigenPuntos>(LM830r.GetString(12)),
-                                LM830DVH = LM830r.GetString(13)
                             }
                         });
                     }
@@ -180,7 +178,7 @@ namespace LM830DAL.LM830RFN2
         {
             try
             {
-                LM830k.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830k.LM830CadenaDVH());
+                string LM830dvh_k = LM830DigitoVerificador.LM830CalcularDVH(LM830k.LM830CadenaDVH());
                 LM830_sqlserver.Open();
                 using (var LM830cmd = new SqlCommand(@"UPDATE Canje
                                                   SET estado = @estado, dniSupervisor = @dniSupervisor, motivoResolucion = @motivo,
@@ -191,7 +189,7 @@ namespace LM830DAL.LM830RFN2
                     LM830cmd.Parameters.AddWithValue("@dniSupervisor", (object?)LM830k.LM830Supervisor?.LM830DNI ?? DBNull.Value);
                     LM830cmd.Parameters.AddWithValue("@motivo", (object?)LM830k.LM830MotivoResolucion ?? DBNull.Value);
                     LM830cmd.Parameters.AddWithValue("@fecha", (object?)LM830k.LM830FechaResolucion ?? DBNull.Value);
-                    LM830cmd.Parameters.AddWithValue("@dvh", LM830k.LM830DVH);
+                    LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_k);
                     LM830cmd.Parameters.AddWithValue("@id", LM830k.LM830IdCanje);
                     if (LM830cmd.ExecuteNonQuery() == 0)
                         throw new Exception("El canje ya fue resuelto por otro usuario.");
@@ -229,22 +227,22 @@ namespace LM830DAL.LM830RFN2
                         LM830d.LM830IdDetalleCanje = (int)LM830cmd.ExecuteScalar();
                     }
 
-                    LM830d.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830d.LM830CadenaDVH());
+                    string LM830dvh_d = LM830DigitoVerificador.LM830CalcularDVH(LM830d.LM830CadenaDVH());
                     using (var LM830cmd = new SqlCommand("UPDATE DetalleCanje SET DVH = @dvh WHERE idDetalleCanje = @id", LM830_sqlserver, LM830tx))
                     {
-                        LM830cmd.Parameters.AddWithValue("@dvh", LM830d.LM830DVH);
+                        LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_d);
                         LM830cmd.Parameters.AddWithValue("@id", LM830d.LM830IdDetalleCanje);
                         LM830cmd.ExecuteNonQuery();
                     }
                 }
 
-                LM830k.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830k.LM830CadenaDVH());
+                string LM830dvh_k = LM830DigitoVerificador.LM830CalcularDVH(LM830k.LM830CadenaDVH());
                 using (var LM830cmd = new SqlCommand(@"UPDATE Canje SET estado = @estado, fechaEntrega = @fecha, DVH = @dvh
                                                   WHERE idCanje = @id AND estado = 'autorizado'", LM830_sqlserver, LM830tx))
                 {
                     LM830cmd.Parameters.AddWithValue("@estado", LM830k.LM830Estado.LM830ATexto());
                     LM830cmd.Parameters.AddWithValue("@fecha", (object?)LM830k.LM830FechaEntrega ?? DBNull.Value);
-                    LM830cmd.Parameters.AddWithValue("@dvh", LM830k.LM830DVH);
+                    LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_k);
                     LM830cmd.Parameters.AddWithValue("@id", LM830k.LM830IdCanje);
                     if (LM830cmd.ExecuteNonQuery() == 0)
                         throw new Exception("El canje ya no está autorizado para entregar.");
@@ -276,7 +274,7 @@ namespace LM830DAL.LM830RFN2
 
                 LM830PremioDAL.LM830ReintegrarStock(LM830k.LM830Premio, LM830_sqlserver, LM830tx);
 
-                LM830k.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830k.LM830CadenaDVH());
+                string LM830dvh_k = LM830DigitoVerificador.LM830CalcularDVH(LM830k.LM830CadenaDVH());
                 using (var LM830cmd = new SqlCommand(@"UPDATE Canje
                                                   SET estado = @estado, dniAnulacion = @dni, motivoAnulacion = @motivo,
                                                       fechaAnulacion = @fecha, DVH = @dvh
@@ -286,7 +284,7 @@ namespace LM830DAL.LM830RFN2
                     LM830cmd.Parameters.AddWithValue("@dni", (object?)LM830k.LM830SupervisorAnulacion?.LM830DNI ?? DBNull.Value);
                     LM830cmd.Parameters.AddWithValue("@motivo", (object?)LM830k.LM830MotivoAnulacion ?? DBNull.Value);
                     LM830cmd.Parameters.AddWithValue("@fecha", (object?)LM830k.LM830FechaAnulacion ?? DBNull.Value);
-                    LM830cmd.Parameters.AddWithValue("@dvh", LM830k.LM830DVH);
+                    LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_k);
                     LM830cmd.Parameters.AddWithValue("@id", LM830k.LM830IdCanje);
                     if (LM830cmd.ExecuteNonQuery() == 0)
                         throw new Exception("El canje ya fue anulado.");
@@ -338,7 +336,6 @@ namespace LM830DAL.LM830RFN2
                             LM830SupervisorAnulacion = LM830r.IsDBNull(13) ? null : new LM830Usuario { LM830DNI = LM830r.GetString(13) },
                             LM830MotivoAnulacion = LM830r.IsDBNull(14) ? null : LM830r.GetString(14),
                             LM830FechaAnulacion = LM830r.IsDBNull(15) ? (DateTime?)null : LM830r.GetDateTime(15),
-                            LM830DVH = LM830r.GetString(16)
                         });
                     }
                 }
@@ -369,7 +366,6 @@ namespace LM830DAL.LM830RFN2
                             LM830IdCanje = LM830r.GetInt32(1),
                             LM830Lote = new LM830LotePuntos { LM830IdLote = LM830r.GetInt32(2) },
                             LM830PuntosDescontados = LM830r.GetInt32(3),
-                            LM830DVH = LM830r.GetString(4)
                         });
                     }
                 }
@@ -421,7 +417,6 @@ namespace LM830DAL.LM830RFN2
             LM830SupervisorAnulacion = LM830r.IsDBNull(11) ? null : new LM830Usuario { LM830DNI = LM830r.GetString(11) },
             LM830MotivoAnulacion = LM830r.IsDBNull(12) ? null : LM830r.GetString(12),
             LM830FechaAnulacion = LM830r.IsDBNull(13) ? (DateTime?)null : LM830r.GetDateTime(13),
-            LM830DVH = LM830r.GetString(14),
             LM830Cliente = new LM830Cliente
             {
                 LM830IdCliente = LM830r.GetInt32(15),
@@ -431,7 +426,6 @@ namespace LM830DAL.LM830RFN2
                 LM830Email = LM830r.GetString(19),
                 LM830Telefono = LM830r.GetString(20),
                 LM830FechaInscripcion = LM830r.GetDateTime(21),
-                LM830DVH = LM830r.GetString(22),
                 LM830Nivel = new LM830Nivel
                 {
                     LM830IdNivel = LM830r.GetInt32(23),

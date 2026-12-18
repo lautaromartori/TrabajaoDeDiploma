@@ -17,6 +17,7 @@ namespace LM830BLL.LM830RFN2
         private readonly LM830PremioDAL LM830_premioDAL = new LM830PremioDAL();
         private readonly LM830LoteBLL LM830_loteBLL = new LM830LoteBLL();
         private readonly LM830DigitoVerificadorBLL LM830_digitoVerificadorBLL = new LM830DigitoVerificadorBLL();
+        private readonly LM830BitacoraBLL LM830_bitacoraBLL = new LM830BitacoraBLL();
 
         public int LM830SaldoVigente(LM830Cliente LM830c) => LM830_loteBLL.LM830ConsultarSaldo(LM830c);
 
@@ -55,6 +56,7 @@ namespace LM830BLL.LM830RFN2
 
             LM830_canjeDAL.LM830Insertar(LM830canje);
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_Canje();
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, $"Registrar solicitud de canje {LM830canje.LM830NroCanje} ({LM830canje.LM830Estado.LM830ATexto()})", 1);
 
             return LM830canje;
         }
@@ -89,6 +91,7 @@ namespace LM830BLL.LM830RFN2
                 throw;
             }
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_Canje();
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, $"Autorizar canje {LM830k.LM830NroCanje}: {LM830k.LM830Estado.LM830ATexto()}", 1);
         }
 
         public List<LM830Canje> LM830ListarAutorizados(string? LM830dniCliente)
@@ -141,6 +144,7 @@ namespace LM830BLL.LM830RFN2
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_LotePuntos();
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_DetalleCanje();
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_Canje();
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, "Entregar premio y emitir comprobante del canje " + LM830k.LM830NroCanje, 1);
 
             return LM830saldo - LM830k.LM830PuntosRequeridos;
         }
@@ -200,6 +204,7 @@ namespace LM830BLL.LM830RFN2
 
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_LotePuntos();
             LM830_digitoVerificadorBLL.LM830RecalcularDVV_Canje();
+            LM830_bitacoraBLL.LM830RegistrarEvento(LM830MODULO, $"Anular canje {LM830k.LM830NroCanje} ({LM830reintegrados} pts reintegrados)", 2);
 
             return LM830reintegrados;
         }

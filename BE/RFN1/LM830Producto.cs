@@ -11,7 +11,5 @@
         public string LM830Nombre { get => LM830nombre; set => LM830nombre = value; }
         public decimal LM830Precio { get => LM830precio; set => LM830precio = value; }
         public LM830Categoria LM830Categoria { get => LM830categoria; set => LM830categoria = value; }
-
-        public override string ToString() => LM830Nombre;
     }
 }

@@ -2,15 +2,8 @@
 {
     partial class LM830Usuarios
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer LM830components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool LM830disposing)
         {
             if (LM830disposing && (LM830components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager LM830resources = new System.ComponentModel.ComponentResourceManager(typeof(LM830Usuarios));
@@ -89,9 +78,6 @@
             this.LM830panel2.SuspendLayout();
             this.LM830panel13.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // panel1
-            // 
             this.LM830panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel1.Controls.Add(this.LM830btnCerrar);
             this.LM830panel1.Controls.Add(this.LM830btnMaximizar);
@@ -104,9 +90,6 @@
             this.LM830panel1.MouseDown += new System.Windows.Forms.MouseEventHandler(this.LM830panel1_MouseDown);
             this.LM830panel1.MouseMove += new System.Windows.Forms.MouseEventHandler(this.LM830panel1_MouseMove);
             this.LM830panel1.MouseUp += new System.Windows.Forms.MouseEventHandler(this.LM830panel1_MouseUp);
-            // 
-            // btnCerrar
-            // 
             this.LM830btnCerrar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnCerrar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnCerrar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnCerrar.Image")));
@@ -117,9 +100,6 @@
             this.LM830btnCerrar.TabIndex = 8;
             this.LM830btnCerrar.TabStop = false;
             this.LM830btnCerrar.Click += new System.EventHandler(this.LM830btnCerrar_Click);
-            // 
-            // btnMaximizar
-            // 
             this.LM830btnMaximizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMaximizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMaximizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMaximizar.Image")));
@@ -130,9 +110,6 @@
             this.LM830btnMaximizar.TabIndex = 7;
             this.LM830btnMaximizar.TabStop = false;
             this.LM830btnMaximizar.Click += new System.EventHandler(this.LM830btnMaximizar_Click);
-            // 
-            // btnMinimizar
-            // 
             this.LM830btnMinimizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMinimizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMinimizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMinimizar.Image")));
@@ -143,9 +120,6 @@
             this.LM830btnMinimizar.TabIndex = 6;
             this.LM830btnMinimizar.TabStop = false;
             this.LM830btnMinimizar.Click += new System.EventHandler(this.LM830btnMinimizar_Click);
-            // 
-            // pictureBox1
-            // 
             this.LM830pictureBox1.BackColor = System.Drawing.Color.Transparent;
             this.LM830pictureBox1.Image = ((System.Drawing.Image)(LM830resources.GetObject("pictureBox1.Image")));
             this.LM830pictureBox1.Location = new System.Drawing.Point(0, 43);
@@ -154,9 +128,6 @@
             this.LM830pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.LM830pictureBox1.TabIndex = 20;
             this.LM830pictureBox1.TabStop = false;
-            // 
-            // dataGridView1
-            // 
             this.LM830dataGridView1.AllowUserToAddRows = false;
             this.LM830dataGridView1.AllowUserToDeleteRows = false;
             this.LM830dataGridView1.AllowUserToResizeColumns = false;
@@ -169,9 +140,6 @@
             this.LM830dataGridView1.TabIndex = 21;
             this.LM830dataGridView1.CellFormatting += new System.Windows.Forms.DataGridViewCellFormattingEventHandler(this.LM830dataGridView1_CellFormatting);
             this.LM830dataGridView1.SelectionChanged += new System.EventHandler(this.LM830dataGridView1_SelectionChanged);
-            // 
-            // txtBoxModo
-            // 
             this.LM830txtBoxModo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830txtBoxModo.Location = new System.Drawing.Point(15, 37);
             this.LM830txtBoxModo.Multiline = true;
@@ -181,9 +149,6 @@
             this.LM830txtBoxModo.TabIndex = 22;
             this.LM830txtBoxModo.Text = "Modo consulta";
             this.LM830txtBoxModo.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // lblMsj
-            // 
             this.LM830lblMsj.AutoSize = true;
             this.LM830lblMsj.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblMsj.ForeColor = System.Drawing.SystemColors.Control;
@@ -192,54 +157,36 @@
             this.LM830lblMsj.Size = new System.Drawing.Size(100, 25);
             this.LM830lblMsj.TabIndex = 23;
             this.LM830lblMsj.Text = "Mensaje:";
-            // 
-            // txtDni
-            // 
             this.LM830txtDni.BackColor = System.Drawing.Color.Gray;
             this.LM830txtDni.Location = new System.Drawing.Point(98, 14);
             this.LM830txtDni.Name = "LM830txtDni";
             this.LM830txtDni.Size = new System.Drawing.Size(167, 20);
             this.LM830txtDni.TabIndex = 24;
             this.LM830txtDni.Tag = "DNI";
-            // 
-            // txtApe
-            // 
             this.LM830txtApe.BackColor = System.Drawing.Color.Gray;
             this.LM830txtApe.Location = new System.Drawing.Point(98, 40);
             this.LM830txtApe.Name = "LM830txtApe";
             this.LM830txtApe.Size = new System.Drawing.Size(167, 20);
             this.LM830txtApe.TabIndex = 25;
             this.LM830txtApe.Tag = "Apellido";
-            // 
-            // txtNom
-            // 
             this.LM830txtNom.BackColor = System.Drawing.Color.Gray;
             this.LM830txtNom.Location = new System.Drawing.Point(98, 66);
             this.LM830txtNom.Name = "LM830txtNom";
             this.LM830txtNom.Size = new System.Drawing.Size(167, 20);
             this.LM830txtNom.TabIndex = 26;
             this.LM830txtNom.Tag = "Nombre";
-            // 
-            // txtEmail
-            // 
             this.LM830txtEmail.BackColor = System.Drawing.Color.Gray;
             this.LM830txtEmail.Location = new System.Drawing.Point(98, 92);
             this.LM830txtEmail.Name = "LM830txtEmail";
             this.LM830txtEmail.Size = new System.Drawing.Size(167, 20);
             this.LM830txtEmail.TabIndex = 27;
             this.LM830txtEmail.Tag = "Email";
-            // 
-            // txtUsuario
-            // 
             this.LM830txtUsuario.BackColor = System.Drawing.Color.Gray;
             this.LM830txtUsuario.Location = new System.Drawing.Point(98, 144);
             this.LM830txtUsuario.Name = "LM830txtUsuario";
             this.LM830txtUsuario.Size = new System.Drawing.Size(167, 20);
             this.LM830txtUsuario.TabIndex = 29;
             this.LM830txtUsuario.Tag = "Login";
-            // 
-            // label2
-            // 
             this.LM830label2.AutoSize = true;
             this.LM830label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830label2.ForeColor = System.Drawing.SystemColors.Control;
@@ -248,9 +195,6 @@
             this.LM830label2.Size = new System.Drawing.Size(37, 16);
             this.LM830label2.TabIndex = 32;
             this.LM830label2.Text = "DNI:";
-            // 
-            // lblApe
-            // 
             this.LM830lblApe.AutoSize = true;
             this.LM830lblApe.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblApe.ForeColor = System.Drawing.SystemColors.Control;
@@ -259,9 +203,6 @@
             this.LM830lblApe.Size = new System.Drawing.Size(77, 16);
             this.LM830lblApe.TabIndex = 33;
             this.LM830lblApe.Text = "Apellidos:";
-            // 
-            // lblNombre
-            // 
             this.LM830lblNombre.AutoSize = true;
             this.LM830lblNombre.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblNombre.ForeColor = System.Drawing.SystemColors.Control;
@@ -270,9 +211,6 @@
             this.LM830lblNombre.Size = new System.Drawing.Size(74, 16);
             this.LM830lblNombre.TabIndex = 34;
             this.LM830lblNombre.Text = "Nombres:";
-            // 
-            // lblEmail
-            // 
             this.LM830lblEmail.AutoSize = true;
             this.LM830lblEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblEmail.ForeColor = System.Drawing.SystemColors.Control;
@@ -281,9 +219,6 @@
             this.LM830lblEmail.Size = new System.Drawing.Size(50, 16);
             this.LM830lblEmail.TabIndex = 35;
             this.LM830lblEmail.Text = "Email:";
-            // 
-            // lblRol
-            // 
             this.LM830lblRol.AutoSize = true;
             this.LM830lblRol.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblRol.ForeColor = System.Drawing.SystemColors.Control;
@@ -292,9 +227,6 @@
             this.LM830lblRol.Size = new System.Drawing.Size(35, 16);
             this.LM830lblRol.TabIndex = 36;
             this.LM830lblRol.Text = "Rol:";
-            // 
-            // lblUsuarioFU
-            // 
             this.LM830lblUsuarioFU.AutoSize = true;
             this.LM830lblUsuarioFU.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblUsuarioFU.ForeColor = System.Drawing.SystemColors.Control;
@@ -303,9 +235,6 @@
             this.LM830lblUsuarioFU.Size = new System.Drawing.Size(49, 16);
             this.LM830lblUsuarioFU.TabIndex = 37;
             this.LM830lblUsuarioFU.Text = "Login:";
-            // 
-            // rbActivos
-            // 
             this.LM830rbActivos.AutoSize = true;
             this.LM830rbActivos.Checked = true;
             this.LM830rbActivos.FlatAppearance.CheckedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(129)))), ((int)(((byte)(199)))), ((int)(((byte)(132)))));
@@ -319,9 +248,6 @@
             this.LM830rbActivos.Text = "Activos";
             this.LM830rbActivos.UseVisualStyleBackColor = true;
             this.LM830rbActivos.CheckedChanged += new System.EventHandler(this.LM830radioButton1_CheckedChanged);
-            // 
-            // rbTodos
-            // 
             this.LM830rbTodos.AutoSize = true;
             this.LM830rbTodos.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830rbTodos.ForeColor = System.Drawing.SystemColors.Control;
@@ -332,9 +258,6 @@
             this.LM830rbTodos.Text = "Todos";
             this.LM830rbTodos.UseVisualStyleBackColor = true;
             this.LM830rbTodos.CheckedChanged += new System.EventHandler(this.LM830radioButton2_CheckedChanged);
-            // 
-            // pnFiltrado
-            // 
             this.LM830pnFiltrado.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830pnFiltrado.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830pnFiltrado.Controls.Add(this.LM830rbActivos);
@@ -343,9 +266,6 @@
             this.LM830pnFiltrado.Name = "LM830pnFiltrado";
             this.LM830pnFiltrado.Size = new System.Drawing.Size(225, 50);
             this.LM830pnFiltrado.TabIndex = 42;
-            // 
-            // panel3
-            // 
             this.LM830panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel3.Controls.Add(this.LM830lblTextoTabla);
             this.LM830panel3.Controls.Add(this.LM830dataGridView1);
@@ -353,9 +273,6 @@
             this.LM830panel3.Name = "LM830panel3";
             this.LM830panel3.Size = new System.Drawing.Size(769, 198);
             this.LM830panel3.TabIndex = 43;
-            // 
-            // lblTextoTabla
-            // 
             this.LM830lblTextoTabla.AutoSize = true;
             this.LM830lblTextoTabla.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblTextoTabla.ForeColor = System.Drawing.SystemColors.Control;
@@ -364,9 +281,6 @@
             this.LM830lblTextoTabla.Size = new System.Drawing.Size(143, 24);
             this.LM830lblTextoTabla.TabIndex = 22;
             this.LM830lblTextoTabla.Text = "Texto de tabla";
-            // 
-            // lblCantidadUsers
-            // 
             this.LM830lblCantidadUsers.AutoSize = true;
             this.LM830lblCantidadUsers.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblCantidadUsers.ForeColor = System.Drawing.SystemColors.Control;
@@ -375,9 +289,6 @@
             this.LM830lblCantidadUsers.Size = new System.Drawing.Size(179, 20);
             this.LM830lblCantidadUsers.TabIndex = 44;
             this.LM830lblCantidadUsers.Text = "Cantidad de Usuarios: 0";
-            // 
-            // btnCrear
-            // 
             this.LM830btnCrear.BackColor = System.Drawing.Color.Transparent;
             this.LM830btnCrear.FlatAppearance.BorderSize = 0;
             this.LM830btnCrear.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -391,9 +302,6 @@
             this.LM830btnCrear.Text = "Crear";
             this.LM830btnCrear.UseVisualStyleBackColor = false;
             this.LM830btnCrear.Click += new System.EventHandler(this.LM830btnCrear_Click);
-            // 
-            // btnDesbloquear
-            // 
             this.LM830btnDesbloquear.BackColor = System.Drawing.Color.Transparent;
             this.LM830btnDesbloquear.FlatAppearance.BorderSize = 0;
             this.LM830btnDesbloquear.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -407,9 +315,6 @@
             this.LM830btnDesbloquear.Text = "Desbloquear";
             this.LM830btnDesbloquear.UseVisualStyleBackColor = false;
             this.LM830btnDesbloquear.Click += new System.EventHandler(this.LM830btnDesbloquear_Click);
-            // 
-            // btnModificar
-            // 
             this.LM830btnModificar.BackColor = System.Drawing.Color.Transparent;
             this.LM830btnModificar.FlatAppearance.BorderSize = 0;
             this.LM830btnModificar.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -423,9 +328,6 @@
             this.LM830btnModificar.Text = "Modificar";
             this.LM830btnModificar.UseVisualStyleBackColor = false;
             this.LM830btnModificar.Click += new System.EventHandler(this.LM830btnModificar_Click);
-            // 
-            // btnActDes
-            // 
             this.LM830btnActDes.BackColor = System.Drawing.Color.Transparent;
             this.LM830btnActDes.FlatAppearance.BorderSize = 0;
             this.LM830btnActDes.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -439,9 +341,6 @@
             this.LM830btnActDes.Text = "Activar/Desactivar";
             this.LM830btnActDes.UseVisualStyleBackColor = false;
             this.LM830btnActDes.Click += new System.EventHandler(this.LM830btnActDes_Click);
-            // 
-            // btnAplicar
-            // 
             this.LM830btnAplicar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830btnAplicar.Enabled = false;
             this.LM830btnAplicar.FlatAppearance.BorderSize = 0;
@@ -455,9 +354,6 @@
             this.LM830btnAplicar.Text = "Aplicar";
             this.LM830btnAplicar.UseVisualStyleBackColor = false;
             this.LM830btnAplicar.Click += new System.EventHandler(this.LM830btnAplicar_Click);
-            // 
-            // btnCancelar
-            // 
             this.LM830btnCancelar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830btnCancelar.Enabled = false;
             this.LM830btnCancelar.FlatAppearance.BorderSize = 0;
@@ -471,9 +367,6 @@
             this.LM830btnCancelar.Text = "Cancelar";
             this.LM830btnCancelar.UseVisualStyleBackColor = false;
             this.LM830btnCancelar.Click += new System.EventHandler(this.LM830btnCancelar_Click);
-            // 
-            // panModificarUsuario
-            // 
             this.LM830panModificarUsuario.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panModificarUsuario.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panModificarUsuario.Controls.Add(this.LM830cbRol);
@@ -494,9 +387,6 @@
             this.LM830panModificarUsuario.Size = new System.Drawing.Size(283, 179);
             this.LM830panModificarUsuario.TabIndex = 52;
             this.LM830panModificarUsuario.EnabledChanged += new System.EventHandler(this.LM830panModificarUsuario_EnabledChanged);
-            // 
-            // btnSalir
-            // 
             this.LM830btnSalir.BackColor = System.Drawing.Color.Transparent;
             this.LM830btnSalir.FlatAppearance.BorderSize = 0;
             this.LM830btnSalir.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
@@ -510,9 +400,6 @@
             this.LM830btnSalir.Text = "SALIR";
             this.LM830btnSalir.UseVisualStyleBackColor = false;
             this.LM830btnSalir.Visible = false;
-            // 
-            // panel4
-            // 
             this.LM830panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel4.Controls.Add(this.LM830lblMsj);
@@ -521,9 +408,6 @@
             this.LM830panel4.Name = "LM830panel4";
             this.LM830panel4.Size = new System.Drawing.Size(280, 247);
             this.LM830panel4.TabIndex = 53;
-            // 
-            // panel5
-            // 
             this.LM830panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel5.Controls.Add(this.LM830lblCantidadUsers);
@@ -531,9 +415,6 @@
             this.LM830panel5.Name = "LM830panel5";
             this.LM830panel5.Size = new System.Drawing.Size(200, 50);
             this.LM830panel5.TabIndex = 54;
-            // 
-            // panel2
-            // 
             this.LM830panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(94)))), ((int)(((byte)(32)))));
             this.LM830panel2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.LM830panel2.Controls.Add(this.LM830panel12);
@@ -556,75 +437,48 @@
             this.LM830panel2.Name = "LM830panel2";
             this.LM830panel2.Size = new System.Drawing.Size(164, 600);
             this.LM830panel2.TabIndex = 55;
-            // 
-            // panel12
-            // 
             this.LM830panel12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel12.Location = new System.Drawing.Point(154, 371);
             this.LM830panel12.Name = "LM830panel12";
             this.LM830panel12.Size = new System.Drawing.Size(10, 41);
             this.LM830panel12.TabIndex = 58;
             this.LM830panel12.Visible = false;
-            // 
-            // panel11
-            // 
             this.LM830panel11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel11.Location = new System.Drawing.Point(154, 330);
             this.LM830panel11.Name = "LM830panel11";
             this.LM830panel11.Size = new System.Drawing.Size(10, 41);
             this.LM830panel11.TabIndex = 57;
-            // 
-            // panel10
-            // 
             this.LM830panel10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel10.Location = new System.Drawing.Point(154, 289);
             this.LM830panel10.Name = "LM830panel10";
             this.LM830panel10.Size = new System.Drawing.Size(10, 41);
             this.LM830panel10.TabIndex = 56;
-            // 
-            // panel9
-            // 
             this.LM830panel9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel9.Location = new System.Drawing.Point(154, 248);
             this.LM830panel9.Name = "LM830panel9";
             this.LM830panel9.Size = new System.Drawing.Size(10, 41);
             this.LM830panel9.TabIndex = 55;
-            // 
-            // panel8
-            // 
             this.LM830panel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel8.Location = new System.Drawing.Point(154, 207);
             this.LM830panel8.Name = "LM830panel8";
             this.LM830panel8.Size = new System.Drawing.Size(10, 41);
             this.LM830panel8.TabIndex = 54;
-            // 
-            // panel7
-            // 
             this.LM830panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel7.Location = new System.Drawing.Point(154, 166);
             this.LM830panel7.Name = "LM830panel7";
             this.LM830panel7.Size = new System.Drawing.Size(10, 41);
             this.LM830panel7.TabIndex = 53;
-            // 
-            // panel6
-            // 
             this.LM830panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel6.Location = new System.Drawing.Point(154, 125);
             this.LM830panel6.Name = "LM830panel6";
             this.LM830panel6.Size = new System.Drawing.Size(10, 41);
             this.LM830panel6.TabIndex = 52;
-            // 
-            // panel13
-            // 
             this.LM830panel13.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel13.Controls.Add(this.LM830lblOpciones);
             this.LM830panel13.Location = new System.Drawing.Point(912, 122);
             this.LM830panel13.Name = "LM830panel13";
             this.LM830panel13.Size = new System.Drawing.Size(164, 49);
             this.LM830panel13.TabIndex = 55;
-            // 
-            // lblOpciones
-            // 
             this.LM830lblOpciones.AutoSize = true;
             this.LM830lblOpciones.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblOpciones.ForeColor = System.Drawing.SystemColors.Control;
@@ -633,18 +487,12 @@
             this.LM830lblOpciones.Size = new System.Drawing.Size(106, 24);
             this.LM830lblOpciones.TabIndex = 44;
             this.LM830lblOpciones.Text = "Opciones:";
-            // 
-            // cbRol
-            // 
             this.LM830cbRol.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.LM830cbRol.FormattingEnabled = true;
             this.LM830cbRol.Location = new System.Drawing.Point(98, 117);
             this.LM830cbRol.Name = "LM830cbRol";
             this.LM830cbRol.Size = new System.Drawing.Size(165, 21);
             this.LM830cbRol.TabIndex = 56;
-            // 
-            // Usuarios
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(94)))), ((int)(((byte)(32)))));

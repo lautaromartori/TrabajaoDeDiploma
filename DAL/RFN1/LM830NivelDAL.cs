@@ -27,14 +27,15 @@ namespace LM830DAL.LM830RFN1
             }
         }
 
-        public List<LM830Nivel> LM830Listar()
+        public List<LM830Nivel> LM830Listar(int LM830idPrograma)
         {
             var LM830lista = new List<LM830Nivel>();
             try
             {
                 LM830_sqlcommand.Parameters.Clear();
                 LM830_sqlcommand.CommandText = @"SELECT idNivel, nombre, puntosMinimos, multiplicador
-                                            FROM Nivel ORDER BY puntosMinimos ASC";
+                                            FROM Nivel WHERE idPrograma = @idPrograma ORDER BY puntosMinimos ASC";
+                LM830_sqlcommand.Parameters.AddWithValue("@idPrograma", LM830idPrograma);
                 LM830_sqlserver.Open();
                 using (SqlDataReader LM830reader = LM830_sqlcommand.ExecuteReader())
                 {

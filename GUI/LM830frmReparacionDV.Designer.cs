@@ -2,15 +2,8 @@
 {
     partial class LM830frmReparacionDV
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer LM830components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool LM830disposing)
         {
             if (LM830disposing && (LM830components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager LM830resources = new System.ComponentModel.ComponentResourceManager(typeof(LM830frmReparacionDV));
@@ -51,17 +40,11 @@
             ((System.ComponentModel.ISupportInitialize)(this.LM830btnMaximizar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.LM830btnMinimizar)).BeginInit();
             this.SuspendLayout();
-            // 
-            // lstInconsistencias
-            // 
             this.LM830lstInconsistencias.FormattingEnabled = true;
             this.LM830lstInconsistencias.Location = new System.Drawing.Point(16, 38);
             this.LM830lstInconsistencias.Name = "LM830lstInconsistencias";
             this.LM830lstInconsistencias.Size = new System.Drawing.Size(668, 95);
             this.LM830lstInconsistencias.TabIndex = 1;
-            // 
-            // panel1
-            // 
             this.LM830panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel1.Controls.Add(this.LM830lblErrorDV);
             this.LM830panel1.Controls.Add(this.LM830lstInconsistencias);
@@ -69,9 +52,6 @@
             this.LM830panel1.Name = "LM830panel1";
             this.LM830panel1.Size = new System.Drawing.Size(700, 148);
             this.LM830panel1.TabIndex = 2;
-            // 
-            // lblErrorDV
-            // 
             this.LM830lblErrorDV.AutoSize = true;
             this.LM830lblErrorDV.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblErrorDV.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -80,9 +60,6 @@
             this.LM830lblErrorDV.Size = new System.Drawing.Size(262, 24);
             this.LM830lblErrorDV.TabIndex = 2;
             this.LM830lblErrorDV.Text = "Inconsistencias Detectadas";
-            // 
-            // panel3
-            // 
             this.LM830panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel3.Controls.Add(this.LM830groupBox1);
             this.LM830panel3.Controls.Add(this.LM830lblModuloReparacion);
@@ -90,9 +67,6 @@
             this.LM830panel3.Name = "LM830panel3";
             this.LM830panel3.Size = new System.Drawing.Size(700, 388);
             this.LM830panel3.TabIndex = 9;
-            // 
-            // groupBox1
-            // 
             this.LM830groupBox1.Controls.Add(this.LM830btnCancelardv);
             this.LM830groupBox1.Controls.Add(this.LM830lblForzar);
             this.LM830groupBox1.Controls.Add(this.LM830lblSelecVers);
@@ -104,9 +78,6 @@
             this.LM830groupBox1.Size = new System.Drawing.Size(641, 321);
             this.LM830groupBox1.TabIndex = 4;
             this.LM830groupBox1.TabStop = false;
-            // 
-            // btnCancelardv
-            // 
             this.LM830btnCancelardv.Location = new System.Drawing.Point(348, 261);
             this.LM830btnCancelardv.Name = "LM830btnCancelardv";
             this.LM830btnCancelardv.Size = new System.Drawing.Size(254, 42);
@@ -114,9 +85,6 @@
             this.LM830btnCancelardv.Text = "Cancelar";
             this.LM830btnCancelardv.UseVisualStyleBackColor = true;
             this.LM830btnCancelardv.Click += new System.EventHandler(this.LM830btnCancelar_Click);
-            // 
-            // lblForzar
-            // 
             this.LM830lblForzar.AutoSize = true;
             this.LM830lblForzar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblForzar.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -125,9 +93,6 @@
             this.LM830lblForzar.Size = new System.Drawing.Size(251, 16);
             this.LM830lblForzar.TabIndex = 6;
             this.LM830lblForzar.Text = "Forzar nuevos digitos verificadores";
-            // 
-            // lblSelecVers
-            // 
             this.LM830lblSelecVers.AutoSize = true;
             this.LM830lblSelecVers.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblSelecVers.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -136,9 +101,6 @@
             this.LM830lblSelecVers.Size = new System.Drawing.Size(173, 16);
             this.LM830lblSelecVers.TabIndex = 5;
             this.LM830lblSelecVers.Text = "Seleccione una version:";
-            // 
-            // btnRestaurar
-            // 
             this.LM830btnRestaurar.Location = new System.Drawing.Point(348, 135);
             this.LM830btnRestaurar.Name = "LM830btnRestaurar";
             this.LM830btnRestaurar.Size = new System.Drawing.Size(254, 42);
@@ -146,17 +108,11 @@
             this.LM830btnRestaurar.Text = "Restaurar Version Anterior";
             this.LM830btnRestaurar.UseVisualStyleBackColor = true;
             this.LM830btnRestaurar.Click += new System.EventHandler(this.LM830btnRestaurar_Click);
-            // 
-            // lstBackups
-            // 
             this.LM830lstBackups.FormattingEnabled = true;
             this.LM830lstBackups.Location = new System.Drawing.Point(51, 135);
             this.LM830lstBackups.Name = "LM830lstBackups";
             this.LM830lstBackups.Size = new System.Drawing.Size(281, 108);
             this.LM830lstBackups.TabIndex = 3;
-            // 
-            // btnRecalcularDV
-            // 
             this.LM830btnRecalcularDV.Location = new System.Drawing.Point(51, 56);
             this.LM830btnRecalcularDV.Name = "LM830btnRecalcularDV";
             this.LM830btnRecalcularDV.Size = new System.Drawing.Size(551, 44);
@@ -164,9 +120,6 @@
             this.LM830btnRecalcularDV.Text = "Recalcular Digito Verificadores";
             this.LM830btnRecalcularDV.UseVisualStyleBackColor = true;
             this.LM830btnRecalcularDV.Click += new System.EventHandler(this.LM830btnRecalcularDV_Click);
-            // 
-            // lblModuloReparacion
-            // 
             this.LM830lblModuloReparacion.AutoSize = true;
             this.LM830lblModuloReparacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblModuloReparacion.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -175,9 +128,6 @@
             this.LM830lblModuloReparacion.Size = new System.Drawing.Size(216, 24);
             this.LM830lblModuloReparacion.TabIndex = 3;
             this.LM830lblModuloReparacion.Text = "Modulo de reparacion";
-            // 
-            // panel2
-            // 
             this.LM830panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel2.Controls.Add(this.LM830btnMaximizar);
             this.LM830panel2.Controls.Add(this.LM830btnMinimizar);
@@ -189,9 +139,6 @@
             this.LM830panel2.MouseDown += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseDown);
             this.LM830panel2.MouseMove += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseMove);
             this.LM830panel2.MouseUp += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseUp);
-            // 
-            // btnMaximizar
-            // 
             this.LM830btnMaximizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMaximizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMaximizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMaximizar.Image")));
@@ -202,9 +149,6 @@
             this.LM830btnMaximizar.TabIndex = 7;
             this.LM830btnMaximizar.TabStop = false;
             this.LM830btnMaximizar.Click += new System.EventHandler(this.LM830btnMaximizar_Click);
-            // 
-            // btnMinimizar
-            // 
             this.LM830btnMinimizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMinimizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMinimizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMinimizar.Image")));
@@ -215,9 +159,6 @@
             this.LM830btnMinimizar.TabIndex = 6;
             this.LM830btnMinimizar.TabStop = false;
             this.LM830btnMinimizar.Click += new System.EventHandler(this.LM830btnMinimizar_Click);
-            // 
-            // frmReparacionDV
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(94)))), ((int)(((byte)(32)))));

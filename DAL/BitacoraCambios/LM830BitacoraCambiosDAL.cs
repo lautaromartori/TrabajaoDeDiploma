@@ -5,7 +5,6 @@ using System.Collections.Generic;
 
 namespace LM830DAL.LM830BitacoraCambios
 {
-    // Lee las versiones que guardaron los triggers y restaura una versión anterior.
     public class LM830BitacoraCambiosDAL : LM830AbstractDAL<LM830BitacoraCambioCliente>
     {
         public List<LM830BitacoraCambioCliente> LM830ListarClientes(string? LM830dni, DateTime LM830desde, DateTime LM830hasta)
@@ -15,7 +14,7 @@ namespace LM830DAL.LM830BitacoraCambios
             {
                 LM830_sqlcommand.Parameters.Clear();
                 LM830_sqlcommand.CommandText = @"SELECT idCambio, idCliente, dni, nombre, apellido, email, telefono, fechaInscripcion, idNivel,
-                                                        fechaCambio, operacion, usuario, activo
+                                                        fechaCambio, operacion, activo
                                                  FROM BitacoraCambiosCliente
                                                  WHERE (@dni IS NULL OR dni = @dni)
                                                    AND fechaCambio >= @desde AND fechaCambio < @hasta
@@ -41,8 +40,7 @@ namespace LM830DAL.LM830BitacoraCambios
                             LM830IdNivel = LM830r.GetInt32(8),
                             LM830FechaCambio = LM830r.GetDateTime(9),
                             LM830Operacion = LM830r.GetString(10),
-                            LM830Usuario = LM830r.GetString(11),
-                            LM830Activo = LM830r.GetBoolean(12)
+                            LM830Activo = LM830r.GetBoolean(11)
                         });
                     }
                 }
@@ -55,8 +53,6 @@ namespace LM830DAL.LM830BitacoraCambios
             return LM830lista;
         }
 
-        // Vuelve el cliente a la versión elegida: actualiza Cliente con esos datos (y su DVH),
-        // desactiva la versión vigente y marca como activa la restaurada.
         public void LM830RestaurarCliente(LM830BitacoraCambioCliente LM830version, string LM830dvh)
         {
             LM830_sqlserver.Open();

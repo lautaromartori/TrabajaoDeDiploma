@@ -221,6 +221,7 @@
       <DependentUpon>LM830Menu.cs</DependentUpon>
     </Compile>
     <Compile Include="Comprobantes\LM830GeneradorPDF.cs" />
+    <Compile Include="LM830Ayuda.cs" />
     <Compile Include="LM830Estilo.cs" />
     <Compile Include="LM830Navegacion.cs" />
     <Compile Include="LM830Program.cs" />
@@ -390,6 +391,16 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Resources\OjoAbierto.png" />
+    <Content Include="Ayuda\*.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Ayuda\estilo.css">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\LeMarchant_DB.sql">
+      <Link>BD\LeMarchant_DB.sql</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Resources\OjoCerrado.png" />
   </ItemGroup>
   <ItemGroup />

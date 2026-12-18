@@ -2,15 +2,8 @@
 {
     partial class LM830FormRestore
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer LM830components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool LM830disposing)
         {
             if (LM830disposing && (LM830components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager LM830resources = new System.ComponentModel.ComponentResourceManager(typeof(LM830FormRestore));
@@ -46,9 +35,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.LM830btnCerrar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.LM830btnMinimizar)).BeginInit();
             this.SuspendLayout();
-            // 
-            // btnVolver
-            // 
             this.LM830btnVolver.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830btnVolver.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.LM830btnVolver.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -59,9 +45,6 @@
             this.LM830btnVolver.Text = "Volver";
             this.LM830btnVolver.UseVisualStyleBackColor = false;
             this.LM830btnVolver.Click += new System.EventHandler(this.LM830btnVolver_Click);
-            // 
-            // btnEjecutar
-            // 
             this.LM830btnEjecutar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830btnEjecutar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.LM830btnEjecutar.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -72,9 +55,6 @@
             this.LM830btnEjecutar.Text = "Ejecutar";
             this.LM830btnEjecutar.UseVisualStyleBackColor = false;
             this.LM830btnEjecutar.Click += new System.EventHandler(this.LM830btnEjecutar_Click);
-            // 
-            // btnExaminar
-            // 
             this.LM830btnExaminar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830btnExaminar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.LM830btnExaminar.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -85,17 +65,11 @@
             this.LM830btnExaminar.Text = "Examinar";
             this.LM830btnExaminar.UseVisualStyleBackColor = false;
             this.LM830btnExaminar.Click += new System.EventHandler(this.LM830btnExaminar_Click);
-            // 
-            // txtPath
-            // 
             this.LM830txtPath.Location = new System.Drawing.Point(81, 12);
             this.LM830txtPath.Multiline = true;
             this.LM830txtPath.Name = "LM830txtPath";
             this.LM830txtPath.Size = new System.Drawing.Size(217, 39);
             this.LM830txtPath.TabIndex = 8;
-            // 
-            // lblPath
-            // 
             this.LM830lblPath.AutoSize = true;
             this.LM830lblPath.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblPath.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -104,9 +78,6 @@
             this.LM830lblPath.Size = new System.Drawing.Size(46, 20);
             this.LM830lblPath.TabIndex = 7;
             this.LM830lblPath.Text = "Path";
-            // 
-            // lblTituloRes
-            // 
             this.LM830lblTituloRes.AutoSize = true;
             this.LM830lblTituloRes.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LM830lblTituloRes.ForeColor = System.Drawing.SystemColors.ControlLightLight;
@@ -115,9 +86,6 @@
             this.LM830lblTituloRes.Size = new System.Drawing.Size(105, 29);
             this.LM830lblTituloRes.TabIndex = 6;
             this.LM830lblTituloRes.Text = "Restore";
-            // 
-            // panel1
-            // 
             this.LM830panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel1.Controls.Add(this.LM830txtPath);
             this.LM830panel1.Controls.Add(this.LM830lblPath);
@@ -125,9 +93,6 @@
             this.LM830panel1.Name = "LM830panel1";
             this.LM830panel1.Size = new System.Drawing.Size(320, 65);
             this.LM830panel1.TabIndex = 12;
-            // 
-            // panel2
-            // 
             this.LM830panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830panel2.Controls.Add(this.LM830btnVolver);
             this.LM830panel2.Controls.Add(this.LM830btnEjecutar);
@@ -136,9 +101,6 @@
             this.LM830panel2.Name = "LM830panel2";
             this.LM830panel2.Size = new System.Drawing.Size(320, 166);
             this.LM830panel2.TabIndex = 13;
-            // 
-            // BarraTitulo
-            // 
             this.LM830BarraTitulo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(125)))), ((int)(((byte)(50)))));
             this.LM830BarraTitulo.Controls.Add(this.LM830btnCerrar);
             this.LM830BarraTitulo.Controls.Add(this.LM830btnMinimizar);
@@ -150,9 +112,6 @@
             this.LM830BarraTitulo.MouseDown += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseDown);
             this.LM830BarraTitulo.MouseMove += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseMove);
             this.LM830BarraTitulo.MouseUp += new System.Windows.Forms.MouseEventHandler(this.LM830BarraTitulo_MouseUp);
-            // 
-            // btnCerrar
-            // 
             this.LM830btnCerrar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnCerrar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnCerrar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnCerrar.Image")));
@@ -162,9 +121,6 @@
             this.LM830btnCerrar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.LM830btnCerrar.TabIndex = 5;
             this.LM830btnCerrar.TabStop = false;
-            // 
-            // btnMinimizar
-            // 
             this.LM830btnMinimizar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.LM830btnMinimizar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LM830btnMinimizar.Image = ((System.Drawing.Image)(LM830resources.GetObject("btnMinimizar.Image")));
@@ -174,9 +130,6 @@
             this.LM830btnMinimizar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.LM830btnMinimizar.TabIndex = 3;
             this.LM830btnMinimizar.TabStop = false;
-            // 
-            // FormRestore
-            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(94)))), ((int)(((byte)(32)))));

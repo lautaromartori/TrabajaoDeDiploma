@@ -28,11 +28,11 @@ namespace LM830DAL.LM830RFN1
                 }
 
                 LM830v.LM830NroComprobante = "V-" + LM830v.LM830IdVenta.ToString("D8");
-                LM830v.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830v.LM830CadenaDVH());
+                string LM830dvh_v = LM830DigitoVerificador.LM830CalcularDVH(LM830v.LM830CadenaDVH());
                 using (var LM830cmd = new SqlCommand("UPDATE Venta SET nroComprobante = @nro, DVH = @dvh WHERE idVenta = @id", LM830_sqlserver, LM830tx))
                 {
                     LM830cmd.Parameters.AddWithValue("@nro", LM830v.LM830NroComprobante);
-                    LM830cmd.Parameters.AddWithValue("@dvh", LM830v.LM830DVH);
+                    LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_v);
                     LM830cmd.Parameters.AddWithValue("@id", LM830v.LM830IdVenta);
                     LM830cmd.ExecuteNonQuery();
                 }
@@ -53,10 +53,10 @@ namespace LM830DAL.LM830RFN1
                         LM830d.LM830IdDetalle = (int)LM830cmd.ExecuteScalar();
                     }
 
-                    LM830d.LM830DVH = LM830DigitoVerificador.LM830CalcularDVH(LM830d.LM830CadenaDVH());
+                    string LM830dvh_d = LM830DigitoVerificador.LM830CalcularDVH(LM830d.LM830CadenaDVH());
                     using (var LM830cmd = new SqlCommand("UPDATE DetalleVenta SET DVH = @dvh WHERE idDetalle = @id", LM830_sqlserver, LM830tx))
                     {
-                        LM830cmd.Parameters.AddWithValue("@dvh", LM830d.LM830DVH);
+                        LM830cmd.Parameters.AddWithValue("@dvh", LM830dvh_d);
                         LM830cmd.Parameters.AddWithValue("@id", LM830d.LM830IdDetalle);
                         LM830cmd.ExecuteNonQuery();
                     }
@@ -124,7 +124,6 @@ namespace LM830DAL.LM830RFN1
                                 },
                                 LM830Total = LM830r.GetDecimal(4),
                                 LM830PuntosAcreditados = LM830r.GetInt32(5),
-                                LM830DVH = LM830r.GetString(6),
                                 LM830TieneLote = LM830r.GetInt32(7) == 1
                             };
                             if (!LM830r.IsDBNull(8))
@@ -138,7 +137,6 @@ namespace LM830DAL.LM830RFN1
                                     LM830Email = LM830r.GetString(12),
                                     LM830Telefono = LM830r.GetString(13),
                                     LM830FechaInscripcion = LM830r.GetDateTime(14),
-                                    LM830DVH = LM830r.GetString(15),
                                     LM830Nivel = new LM830Nivel
                                     {
                                         LM830IdNivel = LM830r.GetInt32(16),
@@ -188,7 +186,6 @@ namespace LM830DAL.LM830RFN1
                             LM830PrecioUnitario = LM830r.GetDecimal(3),
                             LM830Subtotal = LM830r.GetDecimal(4),
                             LM830PuntosCalculados = LM830r.GetInt32(5),
-                            LM830DVH = LM830r.GetString(6),
                             LM830Producto = new LM830Producto
                             {
                                 LM830IdProducto = LM830r.GetInt32(7),
@@ -230,7 +227,6 @@ namespace LM830DAL.LM830RFN1
                             LM830Vendedor = new LM830Usuario { LM830DNI = LM830r.GetString(4) },
                             LM830Total = LM830r.GetDecimal(5),
                             LM830PuntosAcreditados = LM830r.GetInt32(6),
-                            LM830DVH = LM830r.GetString(7)
                         });
                     }
                 }
@@ -264,7 +260,6 @@ namespace LM830DAL.LM830RFN1
                             LM830PrecioUnitario = LM830r.GetDecimal(4),
                             LM830Subtotal = LM830r.GetDecimal(5),
                             LM830PuntosCalculados = LM830r.GetInt32(6),
-                            LM830DVH = LM830r.GetString(7)
                         });
                     }
                 }
